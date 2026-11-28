@@ -1,5 +1,5 @@
 {
-  "updated": "28 NOV 21:12 SGT",
+  "updated": "29 NOV 05:47 SGT",
   "fixtures": [
     {
       "date": "30 NOV",
@@ -130,6 +130,30 @@
     },
     {
       "pos": 5,
+      "team": "Brentford",
+      "played": 12,
+      "won": 5,
+      "draw": 5,
+      "lost": 2,
+      "gf": 24,
+      "ga": 11,
+      "gd": 13,
+      "pts": 20
+    },
+    {
+      "pos": 6,
+      "team": "Leeds",
+      "played": 12,
+      "won": 5,
+      "draw": 5,
+      "lost": 2,
+      "gf": 17,
+      "ga": 9,
+      "gd": 8,
+      "pts": 20
+    },
+    {
+      "pos": 7,
       "team": "Bournemouth",
       "played": 11,
       "won": 5,
@@ -139,30 +163,6 @@
       "ga": 14,
       "gd": 4,
       "pts": 18
-    },
-    {
-      "pos": 6,
-      "team": "Brentford",
-      "played": 11,
-      "won": 4,
-      "draw": 5,
-      "lost": 2,
-      "gf": 20,
-      "ga": 11,
-      "gd": 9,
-      "pts": 17
-    },
-    {
-      "pos": 7,
-      "team": "Leeds",
-      "played": 11,
-      "won": 4,
-      "draw": 5,
-      "lost": 2,
-      "gf": 14,
-      "ga": 9,
-      "gd": 5,
-      "pts": 17
     },
     {
       "pos": 8,
@@ -202,6 +202,18 @@
     },
     {
       "pos": 11,
+      "team": "Aston Villa",
+      "played": 12,
+      "won": 3,
+      "draw": 6,
+      "lost": 3,
+      "gf": 16,
+      "ga": 19,
+      "gd": -3,
+      "pts": 15
+    },
+    {
+      "pos": 12,
       "team": "Hull City",
       "played": 11,
       "won": 3,
@@ -210,18 +222,6 @@
       "gf": 13,
       "ga": 11,
       "gd": 2,
-      "pts": 14
-    },
-    {
-      "pos": 12,
-      "team": "Aston Villa",
-      "played": 11,
-      "won": 3,
-      "draw": 5,
-      "lost": 3,
-      "gf": 14,
-      "ga": 17,
-      "gd": -3,
       "pts": 14
     },
     {
@@ -250,18 +250,30 @@
     },
     {
       "pos": 15,
-      "team": "Coventry",
-      "played": 11,
-      "won": 4,
-      "draw": 0,
-      "lost": 7,
-      "gf": 13,
-      "ga": 21,
-      "gd": -8,
+      "team": "Ipswich",
+      "played": 12,
+      "won": 3,
+      "draw": 3,
+      "lost": 6,
+      "gf": 17,
+      "ga": 24,
+      "gd": -7,
       "pts": 12
     },
     {
       "pos": 16,
+      "team": "Coventry",
+      "played": 12,
+      "won": 4,
+      "draw": 0,
+      "lost": 8,
+      "gf": 13,
+      "ga": 24,
+      "gd": -11,
+      "pts": 12
+    },
+    {
+      "pos": 17,
       "team": "Fulham",
       "played": 11,
       "won": 2,
@@ -270,18 +282,6 @@
       "gf": 11,
       "ga": 13,
       "gd": -2,
-      "pts": 11
-    },
-    {
-      "pos": 17,
-      "team": "Ipswich",
-      "played": 11,
-      "won": 3,
-      "draw": 2,
-      "lost": 6,
-      "gf": 15,
-      "ga": 22,
-      "gd": -7,
       "pts": 11
     },
     {
@@ -299,13 +299,13 @@
     {
       "pos": 19,
       "team": "Man United",
-      "played": 11,
+      "played": 12,
       "won": 1,
       "draw": 5,
-      "lost": 5,
+      "lost": 6,
       "gf": 14,
-      "ga": 23,
-      "gd": -9,
+      "ga": 27,
+      "gd": -13,
       "pts": 8
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "type": "TRANSFER",
-      "player": "Ivan Fresneda",
+      "player": "Antonio Nusa",
       "status": "Reported target"
     }
   ]

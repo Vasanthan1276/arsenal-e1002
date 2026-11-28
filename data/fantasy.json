@@ -1,5 +1,5 @@
 {
-  "updated": "28 NOV, 21:12 SGT",
+  "updated": "29 NOV, 05:47 SGT",
   "gameweek": 12,
   "main": {
     "key": "main",
@@ -9,9 +9,9 @@
     "status": "Live FPL API",
     "entryId": 6522273,
     "gameweek": 12,
-    "gameweekPoints": 2,
-    "totalPoints": 753,
-    "overallRank": 46371,
+    "gameweekPoints": 12,
+    "totalPoints": 763,
+    "overallRank": 69254,
     "bank": 1.2,
     "value": 103.2,
     "activeChip": null,
@@ -77,9 +77,9 @@
         "name": "Justin",
         "position": "DEF",
         "club": "LEE",
-        "totalPoints": 55,
-        "gwPoints": 0,
-        "contribution": 0,
+        "totalPoints": 61,
+        "gwPoints": 6,
+        "contribution": 6,
         "starter": true,
         "benchOrder": null,
         "captain": false,
@@ -147,9 +147,9 @@
         "name": "N.Jackson",
         "position": "FWD",
         "club": "AVL",
-        "totalPoints": 56,
-        "gwPoints": 0,
-        "contribution": 0,
+        "totalPoints": 58,
+        "gwPoints": 2,
+        "contribution": 4,
         "starter": true,
         "benchOrder": null,
         "captain": true,
@@ -189,8 +189,8 @@
         "name": "McGinn",
         "position": "MID",
         "club": "AVL",
-        "totalPoints": 45,
-        "gwPoints": 0,
+        "totalPoints": 46,
+        "gwPoints": 1,
         "contribution": 0,
         "starter": false,
         "benchOrder": 2,
@@ -203,8 +203,8 @@
         "name": "Mbeumo",
         "position": "MID",
         "club": "MUN",
-        "totalPoints": 47,
-        "gwPoints": 0,
+        "totalPoints": 48,
+        "gwPoints": 1,
         "contribution": 0,
         "starter": false,
         "benchOrder": 3,
@@ -249,7 +249,7 @@
       "entryId": 351274,
       "gameweek": 12,
       "entryName": "Golden Eagles D1",
-      "gameweekPoints": 2,
+      "gameweekPoints": 11,
       "totalPoints": 456,
       "leaguePoints": 18,
       "leagueRank": 3,
@@ -281,9 +281,9 @@
           "name": "Muharemović",
           "position": "DEF",
           "club": "LEE",
-          "totalPoints": 58,
-          "gwPoints": 0,
-          "contribution": 0,
+          "totalPoints": 66,
+          "gwPoints": 8,
+          "contribution": 8,
           "starter": true,
           "benchOrder": null
         },
@@ -347,9 +347,9 @@
           "name": "McGinn",
           "position": "MID",
           "club": "AVL",
-          "totalPoints": 45,
-          "gwPoints": 0,
-          "contribution": 0,
+          "totalPoints": 46,
+          "gwPoints": 1,
+          "contribution": 1,
           "starter": true,
           "benchOrder": null
         },
@@ -402,9 +402,9 @@
           "name": "Mbeumo",
           "position": "MID",
           "club": "MUN",
-          "totalPoints": 47,
-          "gwPoints": 0,
-          "contribution": 0,
+          "totalPoints": 48,
+          "gwPoints": 1,
+          "contribution": 1,
           "starter": false,
           "benchOrder": 3
         },
@@ -482,8 +482,8 @@
       "entryId": 351935,
       "gameweek": 12,
       "entryName": "Golden Eagles D2",
-      "gameweekPoints": 0,
-      "totalPoints": 535,
+      "gameweekPoints": 19,
+      "totalPoints": 554,
       "leaguePoints": null,
       "leagueRank": 1,
       "players": [
@@ -492,9 +492,9 @@
           "name": "Trafford",
           "position": "GKP",
           "club": "LEE",
-          "totalPoints": 56,
-          "gwPoints": 0,
-          "contribution": 0,
+          "totalPoints": 63,
+          "gwPoints": 7,
+          "contribution": 7,
           "starter": true,
           "benchOrder": null
         },
@@ -514,9 +514,9 @@
           "name": "Muharemović",
           "position": "DEF",
           "club": "LEE",
-          "totalPoints": 58,
-          "gwPoints": 0,
-          "contribution": 0,
+          "totalPoints": 66,
+          "gwPoints": 8,
+          "contribution": 8,
           "starter": true,
           "benchOrder": null
         },
@@ -547,9 +547,9 @@
           "name": "B.Fernandes",
           "position": "MID",
           "club": "MUN",
-          "totalPoints": 47,
-          "gwPoints": 0,
-          "contribution": 0,
+          "totalPoints": 51,
+          "gwPoints": 4,
+          "contribution": 4,
           "starter": true,
           "benchOrder": null
         },
@@ -624,9 +624,9 @@
           "name": "Cunha",
           "position": "MID",
           "club": "MUN",
-          "totalPoints": 46,
-          "gwPoints": 0,
-          "contribution": 0,
+          "totalPoints": 47,
+          "gwPoints": 1,
+          "contribution": 1,
           "starter": false,
           "benchOrder": 2
         },
@@ -657,14 +657,14 @@
         {
           "rank": 1,
           "name": "Golden Eagles D2",
-          "points": 535,
-          "leaguePoints": 535
+          "points": 554,
+          "leaguePoints": 554
         },
         {
           "rank": 2,
           "name": "Dont stop Baleba-ing",
-          "points": 473,
-          "leaguePoints": 473
+          "points": 483,
+          "leaguePoints": 483
         },
         {
           "rank": 3,
@@ -675,32 +675,32 @@
         {
           "rank": 4,
           "name": "Dinezine Dizane",
-          "points": 377,
-          "leaguePoints": 377
+          "points": 378,
+          "leaguePoints": 378
         },
         {
           "rank": 5,
           "name": "Mighty",
-          "points": 366,
-          "leaguePoints": 366
+          "points": 369,
+          "leaguePoints": 369
         },
         {
           "rank": 6,
           "name": "y0y0y",
-          "points": 359,
-          "leaguePoints": 359
+          "points": 366,
+          "leaguePoints": 366
         },
         {
           "rank": 7,
           "name": "Kubsi FC",
-          "points": 357,
-          "leaguePoints": 357
+          "points": 359,
+          "leaguePoints": 359
         },
         {
           "rank": 8,
           "name": "DontBottleIt",
-          "points": 292,
-          "leaguePoints": 292
+          "points": 306,
+          "leaguePoints": 306
         }
       ]
     }
