@@ -1,5 +1,5 @@
 {
-  "updated": "29 NOV 11:05 SGT",
+  "updated": "29 NOV 21:30 SGT",
   "fixtures": [
     {
       "date": "30 NOV",
@@ -119,14 +119,14 @@
     {
       "pos": 4,
       "team": "Liverpool",
-      "played": 11,
+      "played": 12,
       "won": 6,
-      "draw": 3,
+      "draw": 4,
       "lost": 2,
-      "gf": 18,
-      "ga": 10,
+      "gf": 19,
+      "ga": 11,
       "gd": 8,
-      "pts": 21
+      "pts": 22
     },
     {
       "pos": 5,
@@ -166,6 +166,18 @@
     },
     {
       "pos": 8,
+      "team": "Everton",
+      "played": 12,
+      "won": 4,
+      "draw": 5,
+      "lost": 3,
+      "gf": 13,
+      "ga": 15,
+      "gd": -2,
+      "pts": 17
+    },
+    {
+      "pos": 9,
       "team": "Chelsea",
       "played": 12,
       "won": 5,
@@ -174,18 +186,6 @@
       "gf": 22,
       "ga": 23,
       "gd": -1,
-      "pts": 16
-    },
-    {
-      "pos": 9,
-      "team": "Everton",
-      "played": 11,
-      "won": 4,
-      "draw": 4,
-      "lost": 3,
-      "gf": 12,
-      "ga": 14,
-      "gd": -2,
       "pts": 16
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "type": "TRANSFER",
-      "player": "Antonio Nusa",
+      "player": "Nico Paz",
       "status": "Reported target"
     }
   ]
