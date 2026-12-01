@@ -1,5 +1,5 @@
 {
-  "updated": "30 NOV 23:41 SGT",
+  "updated": "01 DEC 15:00 SGT",
   "fixtures": [
     {
       "date": "03 DEC",
@@ -336,6 +336,11 @@
       "type": "INJURY",
       "player": "Declan Rice",
       "status": "Leg injury"
+    },
+    {
+      "type": "TRANSFER",
+      "player": "Premier League",
+      "status": "Reported target"
     }
   ]
 }
