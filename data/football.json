@@ -1,5 +1,5 @@
 {
-  "updated": "01 DEC 15:00 SGT",
+  "updated": "02 DEC 13:53 SGT",
   "fixtures": [
     {
       "date": "03 DEC",
@@ -238,6 +238,18 @@
     },
     {
       "pos": 14,
+      "team": "Coventry",
+      "played": 13,
+      "won": 5,
+      "draw": 0,
+      "lost": 8,
+      "gf": 15,
+      "ga": 24,
+      "gd": -9,
+      "pts": 15
+    },
+    {
+      "pos": 15,
       "team": "Nott'm Forest",
       "played": 12,
       "won": 3,
@@ -249,27 +261,15 @@
       "pts": 12
     },
     {
-      "pos": 15,
+      "pos": 16,
       "team": "Ipswich",
-      "played": 12,
+      "played": 13,
       "won": 3,
       "draw": 3,
-      "lost": 6,
+      "lost": 7,
       "gf": 17,
-      "ga": 24,
-      "gd": -7,
-      "pts": 12
-    },
-    {
-      "pos": 16,
-      "team": "Coventry",
-      "played": 12,
-      "won": 4,
-      "draw": 0,
-      "lost": 8,
-      "gf": 13,
-      "ga": 24,
-      "gd": -11,
+      "ga": 26,
+      "gd": -9,
       "pts": 12
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "type": "TRANSFER",
-      "player": "Premier League",
+      "player": "Antonio Nusa",
       "status": "Reported target"
     }
   ]
