@@ -1,13 +1,6 @@
 {
-  "updated": "02 DEC 13:53 SGT",
+  "updated": "03 DEC 15:45 SGT",
   "fixtures": [
-    {
-      "date": "03 DEC",
-      "home": "BRENTFORD",
-      "away": "ARSENAL",
-      "time": "04:15 SGT",
-      "utcDate": "2026-12-02T20:15:00Z"
-    },
     {
       "date": "07 DEC",
       "home": "TOTTENHAM",
@@ -28,9 +21,24 @@
       "away": "MAN UNITED",
       "time": "00:30 SGT",
       "utcDate": "2026-12-20T16:30:00Z"
+    },
+    {
+      "date": "28 DEC",
+      "home": "CRYSTAL PALACE",
+      "away": "ARSENAL",
+      "time": "03:00 SGT",
+      "utcDate": "2026-12-27T19:00:00Z"
     }
   ],
   "results": [
+    {
+      "date": "03 DEC",
+      "home": "BRENTFORD",
+      "away": "ARSENAL",
+      "homeScore": 1,
+      "awayScore": 1,
+      "outcome": "D"
+    },
     {
       "date": "30 NOV",
       "home": "ARSENAL",
@@ -62,20 +70,12 @@
       "homeScore": 0,
       "awayScore": 1,
       "outcome": "W"
-    },
-    {
-      "date": "24 OCT",
-      "home": "ARSENAL",
-      "away": "EVERTON",
-      "homeScore": 2,
-      "awayScore": 0,
-      "outcome": "W"
     }
   ],
   "form": [
     "W",
     "W",
-    "W",
+    "D",
     "D",
     "D"
   ],
@@ -83,89 +83,125 @@
     {
       "pos": 1,
       "team": "Arsenal",
-      "played": 12,
+      "played": 13,
       "won": 9,
-      "draw": 2,
+      "draw": 3,
       "lost": 1,
-      "gf": 19,
-      "ga": 9,
+      "gf": 20,
+      "ga": 10,
       "gd": 10,
-      "pts": 29
+      "pts": 30
     },
     {
       "pos": 2,
       "team": "Man City",
-      "played": 12,
-      "won": 7,
+      "played": 13,
+      "won": 8,
       "draw": 2,
       "lost": 3,
-      "gf": 24,
+      "gf": 26,
       "ga": 16,
-      "gd": 8,
-      "pts": 23
+      "gd": 10,
+      "pts": 26
     },
     {
       "pos": 3,
-      "team": "Brighton",
-      "played": 12,
+      "team": "Liverpool",
+      "played": 13,
       "won": 7,
-      "draw": 1,
+      "draw": 4,
+      "lost": 2,
+      "gf": 21,
+      "ga": 12,
+      "gd": 9,
+      "pts": 25
+    },
+    {
+      "pos": 4,
+      "team": "Brighton",
+      "played": 13,
+      "won": 7,
+      "draw": 2,
       "lost": 4,
       "gf": 26,
       "ga": 10,
       "gd": 16,
-      "pts": 22
-    },
-    {
-      "pos": 4,
-      "team": "Liverpool",
-      "played": 12,
-      "won": 6,
-      "draw": 4,
-      "lost": 2,
-      "gf": 19,
-      "ga": 11,
-      "gd": 8,
-      "pts": 22
+      "pts": 23
     },
     {
       "pos": 5,
       "team": "Bournemouth",
-      "played": 12,
+      "played": 13,
       "won": 6,
-      "draw": 3,
+      "draw": 4,
       "lost": 3,
       "gf": 20,
       "ga": 15,
       "gd": 5,
-      "pts": 21
+      "pts": 22
     },
     {
       "pos": 6,
       "team": "Brentford",
-      "played": 12,
+      "played": 13,
       "won": 5,
-      "draw": 5,
+      "draw": 6,
       "lost": 2,
-      "gf": 24,
-      "ga": 11,
+      "gf": 25,
+      "ga": 12,
       "gd": 13,
-      "pts": 20
+      "pts": 21
     },
     {
       "pos": 7,
       "team": "Leeds",
-      "played": 12,
+      "played": 13,
       "won": 5,
       "draw": 5,
-      "lost": 2,
+      "lost": 3,
       "gf": 17,
-      "ga": 9,
-      "gd": 8,
+      "ga": 11,
+      "gd": 6,
       "pts": 20
     },
     {
       "pos": 8,
+      "team": "Chelsea",
+      "played": 13,
+      "won": 6,
+      "draw": 1,
+      "lost": 6,
+      "gf": 24,
+      "ga": 24,
+      "gd": 0,
+      "pts": 19
+    },
+    {
+      "pos": 9,
+      "team": "Newcastle",
+      "played": 13,
+      "won": 5,
+      "draw": 4,
+      "lost": 4,
+      "gf": 18,
+      "ga": 19,
+      "gd": -1,
+      "pts": 19
+    },
+    {
+      "pos": 10,
+      "team": "Hull City",
+      "played": 13,
+      "won": 4,
+      "draw": 6,
+      "lost": 3,
+      "gf": 17,
+      "ga": 14,
+      "gd": 3,
+      "pts": 18
+    },
+    {
+      "pos": 11,
       "team": "Tottenham",
       "played": 12,
       "won": 5,
@@ -177,64 +213,28 @@
       "pts": 18
     },
     {
-      "pos": 9,
-      "team": "Hull City",
-      "played": 12,
-      "won": 4,
-      "draw": 5,
-      "lost": 3,
-      "gf": 16,
-      "ga": 13,
-      "gd": 3,
-      "pts": 17
-    },
-    {
-      "pos": 10,
-      "team": "Everton",
-      "played": 12,
-      "won": 4,
-      "draw": 5,
-      "lost": 3,
-      "gf": 13,
-      "ga": 15,
-      "gd": -2,
-      "pts": 17
-    },
-    {
-      "pos": 11,
-      "team": "Chelsea",
-      "played": 12,
-      "won": 5,
-      "draw": 1,
-      "lost": 6,
-      "gf": 22,
-      "ga": 23,
-      "gd": -1,
-      "pts": 16
-    },
-    {
       "pos": 12,
-      "team": "Newcastle",
-      "played": 12,
+      "team": "Aston Villa",
+      "played": 13,
       "won": 4,
-      "draw": 4,
-      "lost": 4,
-      "gf": 16,
-      "ga": 18,
+      "draw": 6,
+      "lost": 3,
+      "gf": 18,
+      "ga": 20,
       "gd": -2,
-      "pts": 16
+      "pts": 18
     },
     {
       "pos": 13,
-      "team": "Aston Villa",
-      "played": 12,
-      "won": 3,
-      "draw": 6,
-      "lost": 3,
-      "gf": 16,
-      "ga": 19,
+      "team": "Everton",
+      "played": 13,
+      "won": 4,
+      "draw": 5,
+      "lost": 4,
+      "gf": 14,
+      "ga": 17,
       "gd": -3,
-      "pts": 15
+      "pts": 17
     },
     {
       "pos": 14,
@@ -251,14 +251,14 @@
     {
       "pos": 15,
       "team": "Nott'm Forest",
-      "played": 12,
+      "played": 13,
       "won": 3,
-      "draw": 3,
+      "draw": 4,
       "lost": 6,
-      "gf": 12,
-      "ga": 17,
+      "gf": 13,
+      "ga": 18,
       "gd": -5,
-      "pts": 12
+      "pts": 13
     },
     {
       "pos": 16,
@@ -287,37 +287,37 @@
     {
       "pos": 18,
       "team": "Sunderland",
-      "played": 12,
+      "played": 13,
       "won": 2,
       "draw": 3,
-      "lost": 7,
-      "gf": 8,
-      "ga": 19,
-      "gd": -11,
+      "lost": 8,
+      "gf": 9,
+      "ga": 21,
+      "gd": -12,
       "pts": 9
     },
     {
       "pos": 19,
       "team": "Man United",
-      "played": 12,
+      "played": 13,
       "won": 1,
       "draw": 5,
-      "lost": 6,
-      "gf": 14,
-      "ga": 27,
-      "gd": -13,
+      "lost": 7,
+      "gf": 15,
+      "ga": 29,
+      "gd": -14,
       "pts": 8
     },
     {
       "pos": 20,
       "team": "Crystal Palace",
-      "played": 12,
+      "played": 13,
       "won": 2,
       "draw": 1,
-      "lost": 9,
-      "gf": 14,
-      "ga": 30,
-      "gd": -16,
+      "lost": 10,
+      "gf": 15,
+      "ga": 32,
+      "gd": -17,
       "pts": 7
     }
   ],
@@ -331,11 +331,6 @@
       "type": "INJURY",
       "player": "M. Ibáñez",
       "status": "Hamstring"
-    },
-    {
-      "type": "INJURY",
-      "player": "Declan Rice",
-      "status": "Leg injury"
     },
     {
       "type": "TRANSFER",
