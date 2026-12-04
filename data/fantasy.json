@@ -1,5 +1,5 @@
 {
-  "updated": "04 DEC, 14:52 SGT",
+  "updated": "05 DEC, 01:06 SGT",
   "gameweek": 13,
   "main": {
     "key": "main",
@@ -11,7 +11,7 @@
     "gameweek": 13,
     "gameweekPoints": 48,
     "totalPoints": 851,
-    "overallRank": 54644,
+    "overallRank": 61739,
     "bank": 2.1,
     "value": 103.6,
     "activeChip": null,
@@ -250,8 +250,8 @@
       "gameweek": 13,
       "entryName": "Golden Eagles D1",
       "gameweekPoints": 49,
-      "totalPoints": 493,
-      "leaguePoints": 18,
+      "totalPoints": 542,
+      "leaguePoints": 21,
       "leagueRank": 3,
       "players": [
         {
@@ -424,49 +424,49 @@
         {
           "rank": 1,
           "name": "FC Rote Funken 01",
-          "points": 529,
+          "points": 548,
           "leaguePoints": 24
         },
         {
           "rank": 2,
           "name": "Coldah fc",
-          "points": 503,
+          "points": 534,
           "leaguePoints": 22
         },
         {
           "rank": 3,
           "name": "Golden Eagles D1",
-          "points": 493,
-          "leaguePoints": 18
+          "points": 542,
+          "leaguePoints": 21
         },
         {
           "rank": 4,
           "name": "A-ROLE",
-          "points": 472,
-          "leaguePoints": 18
+          "points": 506,
+          "leaguePoints": 21
         },
         {
           "rank": 5,
-          "name": "Mr Vệ",
-          "points": 342,
-          "leaguePoints": 18
+          "name": "Selborne FC",
+          "points": 450,
+          "leaguePoints": 19
         },
         {
           "rank": 6,
-          "name": "Selborne FC",
-          "points": 404,
-          "leaguePoints": 16
+          "name": "Danny",
+          "points": 474,
+          "leaguePoints": 18
         },
         {
           "rank": 7,
-          "name": "Danny",
-          "points": 432,
-          "leaguePoints": 15
+          "name": "Mr Vệ",
+          "points": 367,
+          "leaguePoints": 18
         },
         {
           "rank": 8,
           "name": "XabiXI",
-          "points": 413,
+          "points": 434,
           "leaguePoints": 12
         }
       ]
@@ -482,8 +482,8 @@
       "entryId": 351935,
       "gameweek": 13,
       "entryName": "Golden Eagles D2",
-      "gameweekPoints": 54,
-      "totalPoints": 632,
+      "gameweekPoints": 55,
+      "totalPoints": 633,
       "leaguePoints": null,
       "leagueRank": 1,
       "players": [
@@ -495,6 +495,17 @@
           "totalPoints": 71,
           "gwPoints": 10,
           "contribution": 10,
+          "starter": true,
+          "benchOrder": null
+        },
+        {
+          "id": 580,
+          "name": "Araujo",
+          "position": "DEF",
+          "club": "LIV",
+          "totalPoints": 53,
+          "gwPoints": 2,
+          "contribution": 2,
           "starter": true,
           "benchOrder": null
         },
@@ -521,13 +532,13 @@
           "benchOrder": null
         },
         {
-          "id": 580,
-          "name": "Araujo",
+          "id": 499,
+          "name": "Pedro Porro",
           "position": "DEF",
-          "club": "LIV",
-          "totalPoints": 53,
-          "gwPoints": 2,
-          "contribution": 2,
+          "club": "TOT",
+          "totalPoints": 28,
+          "gwPoints": 1,
+          "contribution": 1,
           "starter": true,
           "benchOrder": null
         },
@@ -554,17 +565,6 @@
           "benchOrder": null
         },
         {
-          "id": 15,
-          "name": "Ødegaard",
-          "position": "MID",
-          "club": "ARS",
-          "totalPoints": 58,
-          "gwPoints": 2,
-          "contribution": 2,
-          "starter": true,
-          "benchOrder": null
-        },
-        {
           "id": 52,
           "name": "Alysson",
           "position": "MID",
@@ -572,6 +572,17 @@
           "totalPoints": 39,
           "gwPoints": 1,
           "contribution": 1,
+          "starter": true,
+          "benchOrder": null
+        },
+        {
+          "id": 15,
+          "name": "Ødegaard",
+          "position": "MID",
+          "club": "ARS",
+          "totalPoints": 58,
+          "gwPoints": 2,
+          "contribution": 2,
           "starter": true,
           "benchOrder": null
         },
@@ -598,17 +609,6 @@
           "benchOrder": null
         },
         {
-          "id": 526,
-          "name": "Solanke",
-          "position": "FWD",
-          "club": "TOT",
-          "totalPoints": 31,
-          "gwPoints": 0,
-          "contribution": 0,
-          "starter": true,
-          "benchOrder": null
-        },
-        {
           "id": 385,
           "name": "Trafford",
           "position": "GKP",
@@ -620,13 +620,13 @@
           "benchOrder": 1
         },
         {
-          "id": 499,
-          "name": "Pedro Porro",
-          "position": "DEF",
+          "id": 526,
+          "name": "Solanke",
+          "position": "FWD",
           "club": "TOT",
-          "totalPoints": 28,
-          "gwPoints": 1,
-          "contribution": 1,
+          "totalPoints": 31,
+          "gwPoints": 0,
+          "contribution": 0,
           "starter": false,
           "benchOrder": 2
         },
@@ -657,38 +657,38 @@
         {
           "rank": 1,
           "name": "Golden Eagles D2",
-          "points": 632,
-          "leaguePoints": 632
+          "points": 633,
+          "leaguePoints": 633
         },
         {
           "rank": 2,
           "name": "Dont stop Baleba-ing",
-          "points": 560,
-          "leaguePoints": 560
+          "points": 563,
+          "leaguePoints": 563
         },
         {
           "rank": 3,
           "name": "1MDD",
-          "points": 522,
-          "leaguePoints": 522
+          "points": 527,
+          "leaguePoints": 527
         },
         {
           "rank": 4,
           "name": "Dinezine Dizane",
-          "points": 443,
-          "leaguePoints": 443
+          "points": 448,
+          "leaguePoints": 448
+        },
+        {
+          "rank": 5,
+          "name": "Kubsi FC",
+          "points": 412,
+          "leaguePoints": 412
         },
         {
           "rank": 5,
           "name": "y0y0y",
-          "points": 411,
-          "leaguePoints": 411
-        },
-        {
-          "rank": 6,
-          "name": "Kubsi FC",
-          "points": 406,
-          "leaguePoints": 406
+          "points": 412,
+          "leaguePoints": 412
         },
         {
           "rank": 7,
@@ -699,8 +699,8 @@
         {
           "rank": 8,
           "name": "DontBottleIt",
-          "points": 357,
-          "leaguePoints": 357
+          "points": 370,
+          "leaguePoints": 370
         }
       ]
     }

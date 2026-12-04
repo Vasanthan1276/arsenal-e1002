@@ -1,5 +1,5 @@
 {
-  "updated": "04 DEC 14:52 SGT",
+  "updated": "05 DEC 01:06 SGT",
   "fixtures": [
     {
       "date": "07 DEC",
@@ -334,8 +334,8 @@
     },
     {
       "type": "TRANSFER",
-      "player": "Antonio Nusa",
-      "status": "Reported target"
+      "player": "Nico Paz",
+      "status": "Talks reported"
     }
   ]
 }
