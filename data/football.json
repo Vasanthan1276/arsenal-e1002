@@ -1,5 +1,5 @@
 {
-  "updated": "03 DEC 15:45 SGT",
+  "updated": "04 DEC 14:52 SGT",
   "fixtures": [
     {
       "date": "07 DEC",
@@ -166,6 +166,18 @@
     },
     {
       "pos": 8,
+      "team": "Tottenham",
+      "played": 13,
+      "won": 5,
+      "draw": 4,
+      "lost": 4,
+      "gf": 15,
+      "ga": 12,
+      "gd": 3,
+      "pts": 19
+    },
+    {
+      "pos": 9,
       "team": "Chelsea",
       "played": 13,
       "won": 6,
@@ -177,7 +189,7 @@
       "pts": 19
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Newcastle",
       "played": 13,
       "won": 5,
@@ -189,7 +201,7 @@
       "pts": 19
     },
     {
-      "pos": 10,
+      "pos": 11,
       "team": "Hull City",
       "played": 13,
       "won": 4,
@@ -197,18 +209,6 @@
       "lost": 3,
       "gf": 17,
       "ga": 14,
-      "gd": 3,
-      "pts": 18
-    },
-    {
-      "pos": 11,
-      "team": "Tottenham",
-      "played": 12,
-      "won": 5,
-      "draw": 3,
-      "lost": 4,
-      "gf": 14,
-      "ga": 11,
       "gd": 3,
       "pts": 18
     },
@@ -262,6 +262,18 @@
     },
     {
       "pos": 16,
+      "team": "Fulham",
+      "played": 13,
+      "won": 2,
+      "draw": 6,
+      "lost": 5,
+      "gf": 13,
+      "ga": 16,
+      "gd": -3,
+      "pts": 12
+    },
+    {
+      "pos": 17,
       "team": "Ipswich",
       "played": 13,
       "won": 3,
@@ -271,18 +283,6 @@
       "ga": 26,
       "gd": -9,
       "pts": 12
-    },
-    {
-      "pos": 17,
-      "team": "Fulham",
-      "played": 12,
-      "won": 2,
-      "draw": 5,
-      "lost": 5,
-      "gf": 12,
-      "ga": 15,
-      "gd": -3,
-      "pts": 11
     },
     {
       "pos": 18,
