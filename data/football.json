@@ -1,5 +1,5 @@
 {
-  "updated": "05 DEC 09:03 SGT",
+  "updated": "05 DEC 18:52 SGT",
   "fixtures": [
     {
       "date": "07 DEC",
@@ -331,11 +331,6 @@
       "type": "INJURY",
       "player": "M. Ibáñez",
       "status": "Hamstring"
-    },
-    {
-      "type": "TRANSFER",
-      "player": "Camilo Duran",
-      "status": "Reported target"
     }
   ]
 }
