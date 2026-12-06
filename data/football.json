@@ -1,13 +1,6 @@
 {
-  "updated": "06 DEC 21:40 SGT",
+  "updated": "07 DEC 05:57 SGT",
   "fixtures": [
-    {
-      "date": "07 DEC",
-      "home": "TOTTENHAM",
-      "away": "ARSENAL",
-      "time": "00:30 SGT",
-      "utcDate": "2026-12-06T16:30:00Z"
-    },
     {
       "date": "13 DEC",
       "home": "ARSENAL",
@@ -28,9 +21,24 @@
       "away": "ARSENAL",
       "time": "03:00 SGT",
       "utcDate": "2026-12-27T19:00:00Z"
+    },
+    {
+      "date": "31 DEC",
+      "home": "FULHAM",
+      "away": "ARSENAL",
+      "time": "03:30 SGT",
+      "utcDate": "2026-12-30T19:30:00Z"
     }
   ],
   "results": [
+    {
+      "date": "07 DEC",
+      "home": "TOTTENHAM",
+      "away": "ARSENAL",
+      "homeScore": 1,
+      "awayScore": 1,
+      "outcome": "D"
+    },
     {
       "date": "03 DEC",
       "home": "BRENTFORD",
@@ -62,19 +70,11 @@
       "homeScore": 1,
       "awayScore": 0,
       "outcome": "W"
-    },
-    {
-      "date": "02 NOV",
-      "home": "LIVERPOOL",
-      "away": "ARSENAL",
-      "homeScore": 0,
-      "awayScore": 1,
-      "outcome": "W"
     }
   ],
   "form": [
     "W",
-    "W",
+    "D",
     "D",
     "D",
     "D"
@@ -83,14 +83,14 @@
     {
       "pos": 1,
       "team": "Arsenal",
-      "played": 13,
+      "played": 14,
       "won": 9,
-      "draw": 3,
+      "draw": 4,
       "lost": 1,
-      "gf": 20,
-      "ga": 10,
+      "gf": 21,
+      "ga": 11,
       "gd": 10,
-      "pts": 30
+      "pts": 31
     },
     {
       "pos": 2,
@@ -191,29 +191,17 @@
     {
       "pos": 10,
       "team": "Tottenham",
-      "played": 13,
+      "played": 14,
       "won": 5,
-      "draw": 4,
+      "draw": 5,
       "lost": 4,
-      "gf": 15,
-      "ga": 12,
+      "gf": 16,
+      "ga": 13,
       "gd": 3,
-      "pts": 19
+      "pts": 20
     },
     {
       "pos": 11,
-      "team": "Newcastle",
-      "played": 13,
-      "won": 5,
-      "draw": 4,
-      "lost": 4,
-      "gf": 18,
-      "ga": 19,
-      "gd": -1,
-      "pts": 19
-    },
-    {
-      "pos": 12,
       "team": "Aston Villa",
       "played": 14,
       "won": 4,
@@ -225,16 +213,28 @@
       "pts": 19
     },
     {
+      "pos": 12,
+      "team": "Newcastle",
+      "played": 14,
+      "won": 5,
+      "draw": 4,
+      "lost": 5,
+      "gf": 18,
+      "ga": 20,
+      "gd": -2,
+      "pts": 19
+    },
+    {
       "pos": 13,
       "team": "Everton",
-      "played": 13,
+      "played": 14,
       "won": 4,
-      "draw": 5,
+      "draw": 6,
       "lost": 4,
-      "gf": 14,
-      "ga": 17,
+      "gf": 16,
+      "ga": 19,
       "gd": -3,
-      "pts": 17
+      "pts": 18
     },
     {
       "pos": 14,
@@ -263,14 +263,14 @@
     {
       "pos": 16,
       "team": "Fulham",
-      "played": 13,
+      "played": 14,
       "won": 2,
-      "draw": 6,
+      "draw": 7,
       "lost": 5,
-      "gf": 13,
-      "ga": 16,
+      "gf": 15,
+      "ga": 18,
       "gd": -3,
-      "pts": 12
+      "pts": 13
     },
     {
       "pos": 17,
@@ -286,6 +286,18 @@
     },
     {
       "pos": 18,
+      "team": "Sunderland",
+      "played": 14,
+      "won": 3,
+      "draw": 3,
+      "lost": 8,
+      "gf": 10,
+      "ga": 21,
+      "gd": -11,
+      "pts": 12
+    },
+    {
+      "pos": 19,
       "team": "Man United",
       "played": 14,
       "won": 2,
@@ -295,18 +307,6 @@
       "ga": 30,
       "gd": -12,
       "pts": 11
-    },
-    {
-      "pos": 19,
-      "team": "Sunderland",
-      "played": 13,
-      "won": 2,
-      "draw": 3,
-      "lost": 8,
-      "gf": 9,
-      "ga": 21,
-      "gd": -12,
-      "pts": 9
     },
     {
       "pos": 20,
