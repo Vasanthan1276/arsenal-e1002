@@ -1,5 +1,5 @@
 {
-  "updated": "06 DEC, 04:40 SGT",
+  "updated": "06 DEC, 11:18 SGT",
   "gameweek": 14,
   "main": {
     "key": "main",
@@ -9,9 +9,9 @@
     "status": "Live FPL API",
     "entryId": 6522273,
     "gameweek": 14,
-    "gameweekPoints": 0,
-    "totalPoints": 879,
-    "overallRank": 114523,
+    "gameweekPoints": 38,
+    "totalPoints": 889,
+    "overallRank": 96911,
     "bank": 2.1,
     "value": 103.7,
     "activeChip": "freehit",
@@ -161,9 +161,9 @@
         "name": "Haaland",
         "position": "FWD",
         "club": "MCI",
-        "totalPoints": 90,
-        "gwPoints": 1,
-        "contribution": 2,
+        "totalPoints": 95,
+        "gwPoints": 6,
+        "contribution": 12,
         "starter": true,
         "benchOrder": null,
         "captain": true,
@@ -483,7 +483,7 @@
       "gameweek": 14,
       "entryName": "Golden Eagles D2",
       "gameweekPoints": 34,
-      "totalPoints": 633,
+      "totalPoints": 667,
       "leaguePoints": null,
       "leagueRank": 1,
       "players": [
@@ -624,9 +624,9 @@
           "name": "Gvardiol",
           "position": "DEF",
           "club": "MCI",
-          "totalPoints": 57,
-          "gwPoints": 0,
-          "contribution": 0,
+          "totalPoints": 58,
+          "gwPoints": 1,
+          "contribution": 1,
           "starter": false,
           "benchOrder": 2
         },
@@ -657,50 +657,50 @@
         {
           "rank": 1,
           "name": "Golden Eagles D2",
-          "points": 633,
-          "leaguePoints": 633
+          "points": 667,
+          "leaguePoints": 667
         },
         {
           "rank": 2,
           "name": "Dont stop Baleba-ing",
-          "points": 563,
-          "leaguePoints": 563
+          "points": 590,
+          "leaguePoints": 590
         },
         {
           "rank": 3,
           "name": "1MDD",
-          "points": 527,
-          "leaguePoints": 527
+          "points": 551,
+          "leaguePoints": 551
         },
         {
           "rank": 4,
           "name": "Dinezine Dizane",
-          "points": 448,
-          "leaguePoints": 448
-        },
-        {
-          "rank": 5,
-          "name": "Kubsi FC",
-          "points": 412,
-          "leaguePoints": 412
+          "points": 477,
+          "leaguePoints": 477
         },
         {
           "rank": 5,
           "name": "y0y0y",
-          "points": 412,
-          "leaguePoints": 412
+          "points": 435,
+          "leaguePoints": 435
+        },
+        {
+          "rank": 6,
+          "name": "Kubsi FC",
+          "points": 429,
+          "leaguePoints": 429
         },
         {
           "rank": 7,
           "name": "Mighty",
-          "points": 396,
-          "leaguePoints": 396
+          "points": 406,
+          "leaguePoints": 406
         },
         {
           "rank": 8,
           "name": "DontBottleIt",
-          "points": 370,
-          "leaguePoints": 370
+          "points": 381,
+          "leaguePoints": 381
         }
       ]
     }

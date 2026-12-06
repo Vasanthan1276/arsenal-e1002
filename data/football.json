@@ -1,5 +1,5 @@
 {
-  "updated": "06 DEC 04:40 SGT",
+  "updated": "06 DEC 11:18 SGT",
   "fixtures": [
     {
       "date": "07 DEC",
@@ -99,8 +99,8 @@
       "won": 8,
       "draw": 3,
       "lost": 3,
-      "gf": 26,
-      "ga": 16,
+      "gf": 27,
+      "ga": 17,
       "gd": 10,
       "pts": 27
     },
@@ -147,8 +147,8 @@
       "won": 5,
       "draw": 7,
       "lost": 2,
-      "gf": 25,
-      "ga": 12,
+      "gf": 26,
+      "ga": 13,
       "gd": 13,
       "pts": 22
     },
