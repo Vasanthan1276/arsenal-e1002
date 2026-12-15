@@ -1,5 +1,5 @@
 {
-  "updated": "14 DEC, 22:27 SGT",
+  "updated": "15 DEC, 20:47 SGT",
   "gameweek": 15,
   "main": {
     "key": "main",
@@ -9,9 +9,9 @@
     "status": "Live FPL API",
     "entryId": 6522273,
     "gameweek": 15,
-    "gameweekPoints": 67,
-    "totalPoints": 964,
-    "overallRank": 74657,
+    "gameweekPoints": 69,
+    "totalPoints": 966,
+    "overallRank": 84365,
     "bank": 1.1,
     "value": 103.7,
     "activeChip": null,
@@ -45,11 +45,11 @@
         "multiplier": 1
       },
       {
-        "id": 115,
-        "name": "De Cuyper",
+        "id": 566,
+        "name": "Silva",
         "position": "DEF",
-        "club": "BHA",
-        "totalPoints": 91,
+        "club": "BOU",
+        "totalPoints": 64,
         "gwPoints": 2,
         "contribution": 2,
         "starter": true,
@@ -59,27 +59,13 @@
         "multiplier": 1
       },
       {
-        "id": 112,
-        "name": "Van Hecke",
+        "id": 115,
+        "name": "De Cuyper",
         "position": "DEF",
-        "club": "TOT",
-        "totalPoints": 72,
-        "gwPoints": 0,
-        "contribution": 0,
-        "starter": true,
-        "benchOrder": null,
-        "captain": false,
-        "viceCaptain": false,
-        "multiplier": 1
-      },
-      {
-        "id": 368,
-        "name": "Szoboszlai",
-        "position": "MID",
-        "club": "LIV",
-        "totalPoints": 55,
-        "gwPoints": 3,
-        "contribution": 3,
+        "club": "BHA",
+        "totalPoints": 91,
+        "gwPoints": 2,
+        "contribution": 2,
         "starter": true,
         "benchOrder": null,
         "captain": false,
@@ -101,6 +87,20 @@
         "multiplier": 1
       },
       {
+        "id": 368,
+        "name": "Szoboszlai",
+        "position": "MID",
+        "club": "LIV",
+        "totalPoints": 55,
+        "gwPoints": 3,
+        "contribution": 3,
+        "starter": true,
+        "benchOrder": null,
+        "captain": false,
+        "viceCaptain": false,
+        "multiplier": 1
+      },
+      {
         "id": 366,
         "name": "Wirtz",
         "position": "MID",
@@ -112,20 +112,6 @@
         "benchOrder": null,
         "captain": false,
         "viceCaptain": true,
-        "multiplier": 1
-      },
-      {
-        "id": 124,
-        "name": "Groß",
-        "position": "MID",
-        "club": "BHA",
-        "totalPoints": 92,
-        "gwPoints": 10,
-        "contribution": 10,
-        "starter": true,
-        "benchOrder": null,
-        "captain": false,
-        "viceCaptain": false,
         "multiplier": 1
       },
       {
@@ -143,13 +129,13 @@
         "multiplier": 1
       },
       {
-        "id": 166,
-        "name": "N.Jackson",
-        "position": "FWD",
-        "club": "AVL",
-        "totalPoints": 81,
-        "gwPoints": 20,
-        "contribution": 20,
+        "id": 124,
+        "name": "Groß",
+        "position": "MID",
+        "club": "BHA",
+        "totalPoints": 92,
+        "gwPoints": 10,
+        "contribution": 10,
         "starter": true,
         "benchOrder": null,
         "captain": false,
@@ -169,6 +155,20 @@
         "captain": true,
         "viceCaptain": false,
         "multiplier": 2
+      },
+      {
+        "id": 166,
+        "name": "N.Jackson",
+        "position": "FWD",
+        "club": "AVL",
+        "totalPoints": 81,
+        "gwPoints": 20,
+        "contribution": 20,
+        "starter": true,
+        "benchOrder": null,
+        "captain": false,
+        "viceCaptain": false,
+        "multiplier": 1
       },
       {
         "id": 496,
@@ -199,12 +199,12 @@
         "multiplier": 0
       },
       {
-        "id": 566,
-        "name": "Silva",
+        "id": 112,
+        "name": "Van Hecke",
         "position": "DEF",
-        "club": "BOU",
-        "totalPoints": 64,
-        "gwPoints": 2,
+        "club": "TOT",
+        "totalPoints": 72,
+        "gwPoints": 0,
         "contribution": 0,
         "starter": false,
         "benchOrder": 3,
@@ -250,8 +250,8 @@
       "gameweek": 15,
       "entryName": "Golden Eagles D1",
       "gameweekPoints": 49,
-      "totalPoints": 594,
-      "leaguePoints": 24,
+      "totalPoints": 643,
+      "leaguePoints": 27,
       "leagueRank": 2,
       "players": [
         {
@@ -391,9 +391,9 @@
           "name": "McBurnie",
           "position": "FWD",
           "club": "HUL",
-          "totalPoints": 69,
-          "gwPoints": 0,
-          "contribution": 0,
+          "totalPoints": 73,
+          "gwPoints": 4,
+          "contribution": 4,
           "starter": false,
           "benchOrder": 2
         },
@@ -424,50 +424,50 @@
         {
           "rank": 1,
           "name": "FC Rote Funken 01",
-          "points": 599,
-          "leaguePoints": 27
+          "points": 640,
+          "leaguePoints": 28
         },
         {
           "rank": 2,
           "name": "Golden Eagles D1",
-          "points": 594,
-          "leaguePoints": 24
+          "points": 643,
+          "leaguePoints": 27
         },
         {
           "rank": 3,
           "name": "A-ROLE",
-          "points": 565,
-          "leaguePoints": 24
+          "points": 606,
+          "leaguePoints": 25
         },
         {
           "rank": 4,
           "name": "Coldah fc",
-          "points": 576,
+          "points": 606,
           "leaguePoints": 22
         },
         {
           "rank": 5,
           "name": "Selborne FC",
-          "points": 490,
-          "leaguePoints": 19
+          "points": 536,
+          "leaguePoints": 22
         },
         {
           "rank": 6,
           "name": "Danny",
-          "points": 502,
+          "points": 536,
           "leaguePoints": 18
         },
         {
           "rank": 7,
-          "name": "Mr Vệ",
-          "points": 389,
+          "name": "XabiXI",
+          "points": 517,
           "leaguePoints": 18
         },
         {
           "rank": 8,
-          "name": "XabiXI",
-          "points": 481,
-          "leaguePoints": 15
+          "name": "Mr Vệ",
+          "points": 401,
+          "leaguePoints": 18
         }
       ]
     },
@@ -663,44 +663,44 @@
         {
           "rank": 2,
           "name": "Dont stop Baleba-ing",
-          "points": 641,
-          "leaguePoints": 641
+          "points": 653,
+          "leaguePoints": 653
         },
         {
           "rank": 3,
           "name": "1MDD",
-          "points": 609,
-          "leaguePoints": 609
+          "points": 615,
+          "leaguePoints": 615
         },
         {
           "rank": 4,
           "name": "Dinezine Dizane",
-          "points": 510,
-          "leaguePoints": 510
+          "points": 518,
+          "leaguePoints": 518
         },
         {
           "rank": 5,
           "name": "y0y0y",
-          "points": 485,
-          "leaguePoints": 485
+          "points": 487,
+          "leaguePoints": 487
         },
         {
           "rank": 6,
           "name": "Kubsi FC",
-          "points": 458,
-          "leaguePoints": 458
+          "points": 481,
+          "leaguePoints": 481
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Mighty",
-          "points": 458,
-          "leaguePoints": 458
+          "points": 460,
+          "leaguePoints": 460
         },
         {
           "rank": 8,
           "name": "DontBottleIt",
-          "points": 434,
-          "leaguePoints": 434
+          "points": 436,
+          "leaguePoints": 436
         }
       ]
     }

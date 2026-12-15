@@ -1,5 +1,5 @@
 {
-  "updated": "14 DEC 22:27 SGT",
+  "updated": "15 DEC 20:47 SGT",
   "fixtures": [
     {
       "date": "21 DEC",
@@ -142,6 +142,18 @@
     },
     {
       "pos": 6,
+      "team": "Hull City",
+      "played": 15,
+      "won": 6,
+      "draw": 6,
+      "lost": 3,
+      "gf": 21,
+      "ga": 14,
+      "gd": 7,
+      "pts": 24
+    },
+    {
+      "pos": 7,
       "team": "Leeds",
       "played": 15,
       "won": 6,
@@ -153,7 +165,7 @@
       "pts": 24
     },
     {
-      "pos": 7,
+      "pos": 8,
       "team": "Chelsea",
       "played": 15,
       "won": 7,
@@ -165,7 +177,7 @@
       "pts": 23
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "Aston Villa",
       "played": 15,
       "won": 5,
@@ -177,7 +189,7 @@
       "pts": 22
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Newcastle",
       "played": 15,
       "won": 6,
@@ -189,7 +201,7 @@
       "pts": 22
     },
     {
-      "pos": 10,
+      "pos": 11,
       "team": "Bournemouth",
       "played": 15,
       "won": 6,
@@ -201,27 +213,15 @@
       "pts": 22
     },
     {
-      "pos": 11,
-      "team": "Hull City",
-      "played": 14,
-      "won": 5,
-      "draw": 6,
-      "lost": 3,
-      "gf": 19,
-      "ga": 14,
-      "gd": 5,
-      "pts": 21
-    },
-    {
       "pos": 12,
       "team": "Tottenham",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "draw": 5,
-      "lost": 4,
+      "lost": 5,
       "gf": 16,
-      "ga": 13,
-      "gd": 3,
+      "ga": 15,
+      "gd": 1,
       "pts": 20
     },
     {
@@ -334,7 +334,7 @@
     },
     {
       "type": "TRANSFER",
-      "player": "Antonio Nusa",
+      "player": "RB Leipzig",
       "status": "Reported target"
     }
   ]
