@@ -1,5 +1,5 @@
 {
-  "updated": "17 DEC 16:35 SGT",
+  "updated": "18 DEC 00:41 SGT",
   "fixtures": [
     {
       "date": "21 DEC",
@@ -331,11 +331,6 @@
       "type": "INJURY",
       "player": "M. Ibáñez",
       "status": "Hamstring"
-    },
-    {
-      "type": "TRANSFER",
-      "player": "RB Leipzig",
-      "status": "Reported target"
     }
   ]
 }
