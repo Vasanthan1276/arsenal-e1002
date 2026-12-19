@@ -1,5 +1,5 @@
 {
-  "updated": "19 DEC 16:04 SGT",
+  "updated": "19 DEC 22:18 SGT",
   "fixtures": [
     {
       "date": "21 DEC",
@@ -131,17 +131,29 @@
     {
       "pos": 5,
       "team": "Brentford",
-      "played": 15,
+      "played": 16,
       "won": 6,
       "draw": 7,
-      "lost": 2,
-      "gf": 28,
-      "ga": 13,
-      "gd": 15,
+      "lost": 3,
+      "gf": 29,
+      "ga": 17,
+      "gd": 12,
       "pts": 25
     },
     {
       "pos": 6,
+      "team": "Newcastle",
+      "played": 16,
+      "won": 7,
+      "draw": 4,
+      "lost": 5,
+      "gf": 25,
+      "ga": 21,
+      "gd": 4,
+      "pts": 25
+    },
+    {
+      "pos": 7,
       "team": "Hull City",
       "played": 15,
       "won": 6,
@@ -153,7 +165,7 @@
       "pts": 24
     },
     {
-      "pos": 7,
+      "pos": 8,
       "team": "Leeds",
       "played": 15,
       "won": 6,
@@ -165,7 +177,7 @@
       "pts": 24
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "Chelsea",
       "played": 15,
       "won": 7,
@@ -177,7 +189,7 @@
       "pts": 23
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Aston Villa",
       "played": 15,
       "won": 5,
@@ -186,18 +198,6 @@
       "gf": 27,
       "ga": 23,
       "gd": 4,
-      "pts": 22
-    },
-    {
-      "pos": 10,
-      "team": "Newcastle",
-      "played": 15,
-      "won": 6,
-      "draw": 4,
-      "lost": 5,
-      "gf": 21,
-      "ga": 20,
-      "gd": 1,
       "pts": 22
     },
     {
