@@ -1,5 +1,5 @@
 {
-  "updated": "21 DEC, 02:35 SGT",
+  "updated": "21 DEC, 07:40 SGT",
   "gameweek": 16,
   "main": {
     "key": "main",
@@ -9,9 +9,9 @@
     "status": "Live FPL API",
     "entryId": 6522273,
     "gameweek": 16,
-    "gameweekPoints": 62,
+    "gameweekPoints": 92,
     "totalPoints": 1058,
-    "overallRank": 64985,
+    "overallRank": 63798,
     "bank": 1.1,
     "value": 103.9,
     "activeChip": null,
@@ -483,7 +483,7 @@
       "gameweek": 16,
       "entryName": "Golden Eagles D2",
       "gameweekPoints": 56,
-      "totalPoints": 760,
+      "totalPoints": 793,
       "leaguePoints": null,
       "leagueRank": 1,
       "players": [
@@ -657,50 +657,50 @@
         {
           "rank": 1,
           "name": "Golden Eagles D2",
-          "points": 760,
-          "leaguePoints": 760
+          "points": 793,
+          "leaguePoints": 793
         },
         {
           "rank": 2,
           "name": "Dont stop Baleba-ing",
-          "points": 684,
-          "leaguePoints": 684
+          "points": 707,
+          "leaguePoints": 707
         },
         {
           "rank": 3,
           "name": "1MDD",
-          "points": 645,
-          "leaguePoints": 645
+          "points": 656,
+          "leaguePoints": 656
         },
         {
           "rank": 4,
           "name": "Dinezine Dizane",
-          "points": 542,
-          "leaguePoints": 542
+          "points": 543,
+          "leaguePoints": 543
         },
         {
           "rank": 5,
-          "name": "Kubsi FC",
-          "points": 489,
-          "leaguePoints": 489
+          "name": "y0y0y",
+          "points": 499,
+          "leaguePoints": 499
         },
         {
           "rank": 6,
-          "name": "y0y0y",
-          "points": 488,
-          "leaguePoints": 488
+          "name": "Kubsi FC",
+          "points": 495,
+          "leaguePoints": 495
         },
         {
           "rank": 7,
           "name": "Mighty",
-          "points": 465,
-          "leaguePoints": 465
+          "points": 475,
+          "leaguePoints": 475
         },
         {
           "rank": 8,
           "name": "DontBottleIt",
-          "points": 454,
-          "leaguePoints": 454
+          "points": 465,
+          "leaguePoints": 465
         }
       ]
     }
