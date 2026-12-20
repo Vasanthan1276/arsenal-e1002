@@ -1,13 +1,6 @@
 {
-  "updated": "20 DEC 20:35 SGT",
+  "updated": "21 DEC 02:35 SGT",
   "fixtures": [
-    {
-      "date": "21 DEC",
-      "home": "ARSENAL",
-      "away": "MAN UNITED",
-      "time": "00:30 SGT",
-      "utcDate": "2026-12-20T16:30:00Z"
-    },
     {
       "date": "28 DEC",
       "home": "CRYSTAL PALACE",
@@ -28,9 +21,24 @@
       "away": "IPSWICH",
       "time": "23:00 SGT",
       "utcDate": "2027-01-02T15:00:00Z"
+    },
+    {
+      "date": "06 JAN",
+      "home": "ARSENAL",
+      "away": "BRENTFORD",
+      "time": "03:30 SGT",
+      "utcDate": "2027-01-05T19:30:00Z"
     }
   ],
   "results": [
+    {
+      "date": "21 DEC",
+      "home": "ARSENAL",
+      "away": "MAN UNITED",
+      "homeScore": 3,
+      "awayScore": 2,
+      "outcome": "W"
+    },
     {
       "date": "13 DEC",
       "home": "ARSENAL",
@@ -62,35 +70,27 @@
       "homeScore": 2,
       "awayScore": 2,
       "outcome": "D"
-    },
-    {
-      "date": "22 NOV",
-      "home": "NEWCASTLE",
-      "away": "ARSENAL",
-      "homeScore": 2,
-      "awayScore": 2,
-      "outcome": "D"
     }
   ],
   "form": [
     "D",
     "D",
     "D",
-    "D",
+    "W",
     "W"
   ],
   "standings": [
     {
       "pos": 1,
       "team": "Arsenal",
-      "played": 15,
-      "won": 10,
+      "played": 16,
+      "won": 11,
       "draw": 4,
       "lost": 1,
-      "gf": 25,
-      "ga": 12,
-      "gd": 13,
-      "pts": 34
+      "gf": 28,
+      "ga": 14,
+      "gd": 14,
+      "pts": 37
     },
     {
       "pos": 2,
@@ -106,6 +106,18 @@
     },
     {
       "pos": 3,
+      "team": "Brighton",
+      "played": 16,
+      "won": 9,
+      "draw": 3,
+      "lost": 4,
+      "gf": 32,
+      "ga": 11,
+      "gd": 21,
+      "pts": 30
+    },
+    {
+      "pos": 4,
       "team": "Liverpool",
       "played": 16,
       "won": 8,
@@ -115,18 +127,6 @@
       "ga": 16,
       "gd": 7,
       "pts": 29
-    },
-    {
-      "pos": 4,
-      "team": "Brighton",
-      "played": 15,
-      "won": 8,
-      "draw": 3,
-      "lost": 4,
-      "gf": 28,
-      "ga": 11,
-      "gd": 17,
-      "pts": 27
     },
     {
       "pos": 5,
@@ -226,11 +226,11 @@
     },
     {
       "pos": 13,
-      "team": "Everton",
-      "played": 15,
+      "team": "Nott'm Forest",
+      "played": 16,
       "won": 4,
       "draw": 6,
-      "lost": 5,
+      "lost": 6,
       "gf": 17,
       "ga": 21,
       "gd": -4,
@@ -238,6 +238,18 @@
     },
     {
       "pos": 14,
+      "team": "Everton",
+      "played": 16,
+      "won": 4,
+      "draw": 6,
+      "lost": 6,
+      "gf": 18,
+      "ga": 23,
+      "gd": -5,
+      "pts": 18
+    },
+    {
+      "pos": 15,
       "team": "Coventry",
       "played": 16,
       "won": 5,
@@ -249,19 +261,19 @@
       "pts": 16
     },
     {
-      "pos": 15,
-      "team": "Nott'm Forest",
-      "played": 15,
+      "pos": 16,
+      "team": "Sunderland",
+      "played": 16,
       "won": 3,
-      "draw": 6,
-      "lost": 6,
-      "gf": 15,
-      "ga": 20,
-      "gd": -5,
-      "pts": 15
+      "draw": 5,
+      "lost": 8,
+      "gf": 14,
+      "ga": 25,
+      "gd": -11,
+      "pts": 14
     },
     {
-      "pos": 16,
+      "pos": 17,
       "team": "Fulham",
       "played": 16,
       "won": 2,
@@ -273,51 +285,39 @@
       "pts": 13
     },
     {
-      "pos": 17,
-      "team": "Sunderland",
-      "played": 15,
-      "won": 3,
-      "draw": 4,
-      "lost": 8,
-      "gf": 12,
-      "ga": 23,
-      "gd": -11,
-      "pts": 13
-    },
-    {
       "pos": 18,
-      "team": "Ipswich",
-      "played": 15,
+      "team": "Crystal Palace",
+      "played": 16,
       "won": 3,
       "draw": 3,
-      "lost": 9,
-      "gf": 18,
-      "ga": 31,
-      "gd": -13,
+      "lost": 10,
+      "gf": 22,
+      "ga": 38,
+      "gd": -16,
       "pts": 12
     },
     {
       "pos": 19,
-      "team": "Man United",
-      "played": 15,
-      "won": 2,
-      "draw": 5,
-      "lost": 8,
-      "gf": 19,
-      "ga": 32,
-      "gd": -13,
-      "pts": 11
+      "team": "Ipswich",
+      "played": 16,
+      "won": 3,
+      "draw": 3,
+      "lost": 10,
+      "gf": 18,
+      "ga": 35,
+      "gd": -17,
+      "pts": 12
     },
     {
       "pos": 20,
-      "team": "Crystal Palace",
-      "played": 15,
-      "won": 3,
-      "draw": 2,
-      "lost": 10,
-      "gf": 20,
-      "ga": 36,
-      "gd": -16,
+      "team": "Man United",
+      "played": 16,
+      "won": 2,
+      "draw": 5,
+      "lost": 9,
+      "gf": 21,
+      "ga": 35,
+      "gd": -14,
       "pts": 11
     }
   ],
@@ -326,11 +326,6 @@
       "type": "INJURY",
       "player": "Bukayo Saka",
       "status": "Thigh injury"
-    },
-    {
-      "type": "INJURY",
-      "player": "M. Ibáñez",
-      "status": "Hamstring"
     },
     {
       "type": "TRANSFER",
