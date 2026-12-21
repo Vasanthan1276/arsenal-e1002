@@ -1,5 +1,5 @@
 {
-  "updated": "21 DEC 23:44 SGT",
+  "updated": "22 DEC 07:05 SGT",
   "fixtures": [
     {
       "date": "28 DEC",
@@ -154,6 +154,18 @@
     },
     {
       "pos": 7,
+      "team": "Aston Villa",
+      "played": 16,
+      "won": 6,
+      "draw": 7,
+      "lost": 3,
+      "gf": 29,
+      "ga": 23,
+      "gd": 6,
+      "pts": 25
+    },
+    {
+      "pos": 8,
       "team": "Newcastle",
       "played": 16,
       "won": 7,
@@ -165,7 +177,7 @@
       "pts": 25
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "Hull City",
       "played": 16,
       "won": 6,
@@ -177,19 +189,19 @@
       "pts": 24
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Chelsea",
-      "played": 15,
+      "played": 16,
       "won": 7,
       "draw": 2,
-      "lost": 6,
+      "lost": 7,
       "gf": 30,
-      "ga": 27,
-      "gd": 3,
+      "ga": 29,
+      "gd": 1,
       "pts": 23
     },
     {
-      "pos": 10,
+      "pos": 11,
       "team": "Bournemouth",
       "played": 16,
       "won": 6,
@@ -199,18 +211,6 @@
       "ga": 22,
       "gd": 0,
       "pts": 23
-    },
-    {
-      "pos": 11,
-      "team": "Aston Villa",
-      "played": 15,
-      "won": 5,
-      "draw": 7,
-      "lost": 3,
-      "gf": 27,
-      "ga": 23,
-      "gd": 4,
-      "pts": 22
     },
     {
       "pos": 12,

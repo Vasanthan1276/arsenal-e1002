@@ -1,5 +1,5 @@
 {
-  "updated": "21 DEC, 23:44 SGT",
+  "updated": "22 DEC, 07:05 SGT",
   "gameweek": 16,
   "main": {
     "key": "main",
@@ -9,9 +9,9 @@
     "status": "Live FPL API",
     "entryId": 6522273,
     "gameweek": 16,
-    "gameweekPoints": 92,
-    "totalPoints": 1058,
-    "overallRank": 63798,
+    "gameweekPoints": 95,
+    "totalPoints": 1061,
+    "overallRank": 61930,
     "bank": 1.1,
     "value": 103.9,
     "activeChip": null,
@@ -77,9 +77,9 @@
         "name": "Palmer",
         "position": "MID",
         "club": "CHE",
-        "totalPoints": 65,
-        "gwPoints": 0,
-        "contribution": 0,
+        "totalPoints": 66,
+        "gwPoints": 1,
+        "contribution": 1,
         "starter": true,
         "benchOrder": null,
         "captain": false,
@@ -133,9 +133,9 @@
         "name": "N.Jackson",
         "position": "FWD",
         "club": "AVL",
-        "totalPoints": 81,
-        "gwPoints": 0,
-        "contribution": 0,
+        "totalPoints": 83,
+        "gwPoints": 2,
+        "contribution": 2,
         "starter": true,
         "benchOrder": null,
         "captain": false,
@@ -249,7 +249,7 @@
       "entryId": 351274,
       "gameweek": 16,
       "entryName": "Golden Eagles D1",
-      "gameweekPoints": 61,
+      "gameweekPoints": 62,
       "totalPoints": 643,
       "leaguePoints": 27,
       "leagueRank": 2,
@@ -314,9 +314,9 @@
           "name": "Palmer",
           "position": "MID",
           "club": "CHE",
-          "totalPoints": 65,
-          "gwPoints": 0,
-          "contribution": 0,
+          "totalPoints": 66,
+          "gwPoints": 1,
+          "contribution": 1,
           "starter": true,
           "benchOrder": null
         },
@@ -669,20 +669,20 @@
         {
           "rank": 3,
           "name": "1MDD",
-          "points": 656,
-          "leaguePoints": 656
+          "points": 660,
+          "leaguePoints": 660
         },
         {
           "rank": 4,
           "name": "Dinezine Dizane",
-          "points": 543,
-          "leaguePoints": 543
+          "points": 546,
+          "leaguePoints": 546
         },
         {
           "rank": 5,
           "name": "y0y0y",
-          "points": 499,
-          "leaguePoints": 499
+          "points": 498,
+          "leaguePoints": 498
         },
         {
           "rank": 6,
@@ -693,14 +693,14 @@
         {
           "rank": 7,
           "name": "Mighty",
-          "points": 475,
-          "leaguePoints": 475
+          "points": 477,
+          "leaguePoints": 477
         },
         {
           "rank": 8,
           "name": "DontBottleIt",
-          "points": 465,
-          "leaguePoints": 465
+          "points": 466,
+          "leaguePoints": 466
         }
       ]
     }
