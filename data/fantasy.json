@@ -1,5 +1,5 @@
 {
-  "updated": "22 DEC, 14:50 SGT",
+  "updated": "22 DEC, 23:57 SGT",
   "gameweek": 16,
   "main": {
     "key": "main",
@@ -9,9 +9,9 @@
     "status": "Live FPL API",
     "entryId": 6522273,
     "gameweek": 16,
-    "gameweekPoints": 95,
-    "totalPoints": 1061,
-    "overallRank": 61930,
+    "gameweekPoints": 98,
+    "totalPoints": 1064,
+    "overallRank": 55883,
     "bank": 1.1,
     "value": 103.9,
     "activeChip": null,
@@ -31,13 +31,13 @@
         "multiplier": 1
       },
       {
-        "id": 8,
-        "name": "Calafiori",
+        "id": 112,
+        "name": "Van Hecke",
         "position": "DEF",
-        "club": "ARS",
-        "totalPoints": 65,
-        "gwPoints": 0,
-        "contribution": 0,
+        "club": "TOT",
+        "totalPoints": 75,
+        "gwPoints": 3,
+        "contribution": 3,
         "starter": true,
         "benchOrder": null,
         "captain": false,
@@ -101,6 +101,20 @@
         "multiplier": 1
       },
       {
+        "id": 453,
+        "name": "Barnes",
+        "position": "MID",
+        "club": "NEW",
+        "totalPoints": 98,
+        "gwPoints": 18,
+        "contribution": 18,
+        "starter": true,
+        "benchOrder": null,
+        "captain": false,
+        "viceCaptain": false,
+        "multiplier": 1
+      },
+      {
         "id": 124,
         "name": "Groß",
         "position": "MID",
@@ -115,18 +129,18 @@
         "multiplier": 1
       },
       {
-        "id": 453,
-        "name": "Barnes",
-        "position": "MID",
-        "club": "NEW",
-        "totalPoints": 98,
-        "gwPoints": 18,
-        "contribution": 18,
+        "id": 411,
+        "name": "Haaland",
+        "position": "FWD",
+        "club": "MCI",
+        "totalPoints": 114,
+        "gwPoints": 13,
+        "contribution": 26,
         "starter": true,
         "benchOrder": null,
-        "captain": false,
+        "captain": true,
         "viceCaptain": false,
-        "multiplier": 1
+        "multiplier": 2
       },
       {
         "id": 166,
@@ -157,20 +171,6 @@
         "multiplier": 1
       },
       {
-        "id": 411,
-        "name": "Haaland",
-        "position": "FWD",
-        "club": "MCI",
-        "totalPoints": 114,
-        "gwPoints": 13,
-        "contribution": 26,
-        "starter": true,
-        "benchOrder": null,
-        "captain": true,
-        "viceCaptain": false,
-        "multiplier": 2
-      },
-      {
         "id": 496,
         "name": "Kinsky",
         "position": "GKP",
@@ -199,12 +199,12 @@
         "multiplier": 0
       },
       {
-        "id": 112,
-        "name": "Van Hecke",
+        "id": 8,
+        "name": "Calafiori",
         "position": "DEF",
-        "club": "TOT",
-        "totalPoints": 75,
-        "gwPoints": 3,
+        "club": "ARS",
+        "totalPoints": 65,
+        "gwPoints": 0,
         "contribution": 0,
         "starter": false,
         "benchOrder": 3,
@@ -250,8 +250,8 @@
       "gameweek": 16,
       "entryName": "Golden Eagles D1",
       "gameweekPoints": 62,
-      "totalPoints": 643,
-      "leaguePoints": 27,
+      "totalPoints": 705,
+      "leaguePoints": 30,
       "leagueRank": 2,
       "players": [
         {
@@ -424,49 +424,49 @@
         {
           "rank": 1,
           "name": "FC Rote Funken 01",
-          "points": 640,
-          "leaguePoints": 28
+          "points": 672,
+          "leaguePoints": 31
         },
         {
           "rank": 2,
           "name": "Golden Eagles D1",
-          "points": 643,
-          "leaguePoints": 27
+          "points": 705,
+          "leaguePoints": 30
         },
         {
           "rank": 3,
-          "name": "A-ROLE",
-          "points": 606,
+          "name": "Coldah fc",
+          "points": 659,
           "leaguePoints": 25
         },
         {
           "rank": 4,
-          "name": "Coldah fc",
-          "points": 606,
-          "leaguePoints": 22
+          "name": "A-ROLE",
+          "points": 650,
+          "leaguePoints": 25
         },
         {
           "rank": 5,
           "name": "Selborne FC",
-          "points": 536,
+          "points": 566,
           "leaguePoints": 22
         },
         {
           "rank": 6,
           "name": "Danny",
-          "points": 536,
-          "leaguePoints": 18
+          "points": 569,
+          "leaguePoints": 21
         },
         {
           "rank": 7,
           "name": "XabiXI",
-          "points": 517,
+          "points": 555,
           "leaguePoints": 18
         },
         {
           "rank": 8,
           "name": "Mr Vệ",
-          "points": 401,
+          "points": 423,
           "leaguePoints": 18
         }
       ]
@@ -663,32 +663,32 @@
         {
           "rank": 2,
           "name": "Dont stop Baleba-ing",
-          "points": 707,
-          "leaguePoints": 707
+          "points": 716,
+          "leaguePoints": 716
         },
         {
           "rank": 3,
           "name": "1MDD",
-          "points": 660,
-          "leaguePoints": 660
+          "points": 674,
+          "leaguePoints": 674
         },
         {
           "rank": 4,
           "name": "Dinezine Dizane",
-          "points": 546,
-          "leaguePoints": 546
+          "points": 554,
+          "leaguePoints": 554
         },
         {
           "rank": 5,
-          "name": "y0y0y",
-          "points": 498,
-          "leaguePoints": 498
+          "name": "Kubsi FC",
+          "points": 512,
+          "leaguePoints": 512
         },
         {
           "rank": 6,
-          "name": "Kubsi FC",
-          "points": 495,
-          "leaguePoints": 495
+          "name": "y0y0y",
+          "points": 505,
+          "leaguePoints": 505
         },
         {
           "rank": 7,
@@ -699,8 +699,8 @@
         {
           "rank": 8,
           "name": "DontBottleIt",
-          "points": 466,
-          "leaguePoints": 466
+          "points": 473,
+          "leaguePoints": 473
         }
       ]
     }
