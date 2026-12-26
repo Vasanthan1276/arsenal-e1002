@@ -1,5 +1,5 @@
 {
-  "updated": "27 DEC 01:44 SGT",
+  "updated": "27 DEC 06:00 SGT",
   "fixtures": [
     {
       "date": "28 DEC",
@@ -94,6 +94,18 @@
     },
     {
       "pos": 2,
+      "team": "Man City",
+      "played": 17,
+      "won": 10,
+      "draw": 4,
+      "lost": 3,
+      "gf": 34,
+      "ga": 22,
+      "gd": 12,
+      "pts": 34
+    },
+    {
+      "pos": 3,
       "team": "Brighton",
       "played": 17,
       "won": 10,
@@ -105,26 +117,14 @@
       "pts": 33
     },
     {
-      "pos": 3,
-      "team": "Man City",
-      "played": 16,
-      "won": 9,
-      "draw": 4,
-      "lost": 3,
-      "gf": 32,
-      "ga": 21,
-      "gd": 11,
-      "pts": 31
-    },
-    {
       "pos": 4,
       "team": "Liverpool",
       "played": 17,
       "won": 8,
       "draw": 6,
       "lost": 3,
-      "gf": 23,
-      "ga": 16,
+      "gf": 24,
+      "ga": 17,
       "gd": 7,
       "pts": 30
     },
@@ -171,21 +171,21 @@
       "won": 6,
       "draw": 7,
       "lost": 4,
-      "gf": 22,
-      "ga": 16,
+      "gf": 23,
+      "ga": 17,
       "gd": 6,
       "pts": 25
     },
     {
       "pos": 9,
       "team": "Newcastle",
-      "played": 16,
+      "played": 17,
       "won": 7,
       "draw": 4,
-      "lost": 5,
-      "gf": 25,
-      "ga": 21,
-      "gd": 4,
+      "lost": 6,
+      "gf": 26,
+      "ga": 23,
+      "gd": 3,
       "pts": 25
     },
     {
