@@ -1,12 +1,12 @@
 {
-  "updated": "26 DEC, 10:24 SGT",
+  "updated": "26 DEC, 19:04 SGT",
   "gameweek": 16,
   "main": {
     "key": "main",
     "name": "Main FPL",
     "format": "Classic FPL",
     "source": "live",
-    "status": "Live FPL API",
+    "status": "Live update unavailable: 503 https://fantasy.premierleague.com/api/entry/6522273/: \"The game is being updated.\"",
     "entryId": 6522273,
     "gameweek": 16,
     "gameweekPoints": 98,
