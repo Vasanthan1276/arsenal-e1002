@@ -1,13 +1,6 @@
 {
-  "updated": "28 DEC 00:59 SGT",
+  "updated": "28 DEC 06:26 SGT",
   "fixtures": [
-    {
-      "date": "28 DEC",
-      "home": "CRYSTAL PALACE",
-      "away": "ARSENAL",
-      "time": "03:00 SGT",
-      "utcDate": "2026-12-27T19:00:00Z"
-    },
     {
       "date": "31 DEC",
       "home": "FULHAM",
@@ -28,9 +21,24 @@
       "away": "BRENTFORD",
       "time": "03:30 SGT",
       "utcDate": "2027-01-05T19:30:00Z"
+    },
+    {
+      "date": "16 JAN",
+      "home": "HULL CITY",
+      "away": "ARSENAL",
+      "time": "23:00 SGT",
+      "utcDate": "2027-01-16T15:00:00Z"
     }
   ],
   "results": [
+    {
+      "date": "28 DEC",
+      "home": "CRYSTAL PALACE",
+      "away": "ARSENAL",
+      "homeScore": 1,
+      "awayScore": 1,
+      "outcome": "D"
+    },
     {
       "date": "21 DEC",
       "home": "ARSENAL",
@@ -62,35 +70,27 @@
       "homeScore": 1,
       "awayScore": 1,
       "outcome": "D"
-    },
-    {
-      "date": "30 NOV",
-      "home": "ARSENAL",
-      "away": "MAN CITY",
-      "homeScore": 2,
-      "awayScore": 2,
-      "outcome": "D"
     }
   ],
   "form": [
     "D",
     "D",
-    "D",
     "W",
-    "W"
+    "W",
+    "D"
   ],
   "standings": [
     {
       "pos": 1,
       "team": "Arsenal",
-      "played": 16,
+      "played": 17,
       "won": 11,
-      "draw": 4,
+      "draw": 5,
       "lost": 1,
-      "gf": 28,
-      "ga": 14,
+      "gf": 29,
+      "ga": 15,
       "gd": 14,
-      "pts": 37
+      "pts": 38
     },
     {
       "pos": 2,
@@ -229,12 +229,12 @@
       "team": "Nott'm Forest",
       "played": 17,
       "won": 4,
-      "draw": 7,
-      "lost": 6,
+      "draw": 6,
+      "lost": 7,
       "gf": 17,
-      "ga": 21,
-      "gd": -4,
-      "pts": 19
+      "ga": 23,
+      "gd": -6,
+      "pts": 18
     },
     {
       "pos": 14,
@@ -274,6 +274,18 @@
     },
     {
       "pos": 17,
+      "team": "Man United",
+      "played": 17,
+      "won": 3,
+      "draw": 5,
+      "lost": 9,
+      "gf": 23,
+      "ga": 35,
+      "gd": -12,
+      "pts": 14
+    },
+    {
+      "pos": 18,
       "team": "Fulham",
       "played": 17,
       "won": 2,
@@ -285,7 +297,19 @@
       "pts": 13
     },
     {
-      "pos": 18,
+      "pos": 19,
+      "team": "Crystal Palace",
+      "played": 17,
+      "won": 3,
+      "draw": 4,
+      "lost": 10,
+      "gf": 23,
+      "ga": 39,
+      "gd": -16,
+      "pts": 13
+    },
+    {
+      "pos": 20,
       "team": "Ipswich",
       "played": 17,
       "won": 3,
@@ -295,30 +319,6 @@
       "ga": 35,
       "gd": -17,
       "pts": 13
-    },
-    {
-      "pos": 19,
-      "team": "Man United",
-      "played": 17,
-      "won": 2,
-      "draw": 6,
-      "lost": 9,
-      "gf": 21,
-      "ga": 35,
-      "gd": -14,
-      "pts": 12
-    },
-    {
-      "pos": 20,
-      "team": "Crystal Palace",
-      "played": 16,
-      "won": 3,
-      "draw": 3,
-      "lost": 10,
-      "gf": 22,
-      "ga": 38,
-      "gd": -16,
-      "pts": 12
     }
   ],
   "squadWatch": [
