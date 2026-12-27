@@ -1,5 +1,5 @@
 {
-  "updated": "27 DEC 16:58 SGT",
+  "updated": "28 DEC 00:59 SGT",
   "fixtures": [
     {
       "date": "28 DEC",
@@ -166,6 +166,18 @@
     },
     {
       "pos": 8,
+      "team": "Chelsea",
+      "played": 17,
+      "won": 8,
+      "draw": 2,
+      "lost": 7,
+      "gf": 33,
+      "ga": 30,
+      "gd": 3,
+      "pts": 26
+    },
+    {
+      "pos": 9,
       "team": "Hull City",
       "played": 17,
       "won": 6,
@@ -177,7 +189,7 @@
       "pts": 25
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Newcastle",
       "played": 17,
       "won": 7,
@@ -187,18 +199,6 @@
       "ga": 23,
       "gd": 3,
       "pts": 25
-    },
-    {
-      "pos": 10,
-      "team": "Chelsea",
-      "played": 16,
-      "won": 7,
-      "draw": 2,
-      "lost": 7,
-      "gf": 30,
-      "ga": 29,
-      "gd": 1,
-      "pts": 23
     },
     {
       "pos": 11,
@@ -227,14 +227,14 @@
     {
       "pos": 13,
       "team": "Nott'm Forest",
-      "played": 16,
+      "played": 17,
       "won": 4,
-      "draw": 6,
+      "draw": 7,
       "lost": 6,
       "gf": 17,
       "ga": 21,
       "gd": -4,
-      "pts": 18
+      "pts": 19
     },
     {
       "pos": 14,
@@ -263,13 +263,13 @@
     {
       "pos": 16,
       "team": "Coventry",
-      "played": 16,
+      "played": 17,
       "won": 5,
       "draw": 1,
-      "lost": 10,
-      "gf": 17,
-      "ga": 34,
-      "gd": -17,
+      "lost": 11,
+      "gf": 18,
+      "ga": 37,
+      "gd": -19,
       "pts": 16
     },
     {
@@ -298,6 +298,18 @@
     },
     {
       "pos": 19,
+      "team": "Man United",
+      "played": 17,
+      "won": 2,
+      "draw": 6,
+      "lost": 9,
+      "gf": 21,
+      "ga": 35,
+      "gd": -14,
+      "pts": 12
+    },
+    {
+      "pos": 20,
       "team": "Crystal Palace",
       "played": 16,
       "won": 3,
@@ -307,18 +319,6 @@
       "ga": 38,
       "gd": -16,
       "pts": 12
-    },
-    {
-      "pos": 20,
-      "team": "Man United",
-      "played": 16,
-      "won": 2,
-      "draw": 5,
-      "lost": 9,
-      "gf": 21,
-      "ga": 35,
-      "gd": -14,
-      "pts": 11
     }
   ],
   "squadWatch": [
@@ -329,7 +329,7 @@
     },
     {
       "type": "TRANSFER",
-      "player": "Real Madrid",
+      "player": "Vinicius Junior",
       "status": "Reported target"
     }
   ]
