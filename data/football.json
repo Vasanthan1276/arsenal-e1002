@@ -1,5 +1,5 @@
 {
-  "updated": "29 DEC 20:46 SGT",
+  "updated": "30 DEC 05:18 SGT",
   "fixtures": [
     {
       "date": "31 DEC",
@@ -95,29 +95,41 @@
     {
       "pos": 2,
       "team": "Man City",
-      "played": 17,
+      "played": 18,
       "won": 10,
-      "draw": 4,
+      "draw": 5,
       "lost": 3,
       "gf": 34,
       "ga": 22,
       "gd": 12,
-      "pts": 34
+      "pts": 35
     },
     {
       "pos": 3,
       "team": "Brighton",
-      "played": 17,
+      "played": 18,
       "won": 10,
-      "draw": 3,
+      "draw": 4,
       "lost": 4,
-      "gf": 36,
-      "ga": 11,
+      "gf": 37,
+      "ga": 12,
       "gd": 25,
-      "pts": 33
+      "pts": 34
     },
     {
       "pos": 4,
+      "team": "Leeds",
+      "played": 18,
+      "won": 8,
+      "draw": 6,
+      "lost": 4,
+      "gf": 25,
+      "ga": 14,
+      "gd": 11,
+      "pts": 30
+    },
+    {
+      "pos": 5,
       "team": "Liverpool",
       "played": 17,
       "won": 8,
@@ -129,7 +141,7 @@
       "pts": 30
     },
     {
-      "pos": 5,
+      "pos": 6,
       "team": "Aston Villa",
       "played": 17,
       "won": 7,
@@ -139,18 +151,6 @@
       "ga": 23,
       "gd": 8,
       "pts": 28
-    },
-    {
-      "pos": 6,
-      "team": "Leeds",
-      "played": 17,
-      "won": 7,
-      "draw": 6,
-      "lost": 4,
-      "gf": 22,
-      "ga": 14,
-      "gd": 8,
-      "pts": 27
     },
     {
       "pos": 7,
@@ -178,18 +178,6 @@
     },
     {
       "pos": 9,
-      "team": "Hull City",
-      "played": 17,
-      "won": 6,
-      "draw": 7,
-      "lost": 4,
-      "gf": 23,
-      "ga": 17,
-      "gd": 6,
-      "pts": 25
-    },
-    {
-      "pos": 10,
       "team": "Newcastle",
       "played": 17,
       "won": 7,
@@ -201,16 +189,28 @@
       "pts": 25
     },
     {
+      "pos": 10,
+      "team": "Hull City",
+      "played": 18,
+      "won": 6,
+      "draw": 7,
+      "lost": 5,
+      "gf": 23,
+      "ga": 20,
+      "gd": 3,
+      "pts": 25
+    },
+    {
       "pos": 11,
       "team": "Tottenham",
-      "played": 17,
+      "played": 18,
       "won": 6,
-      "draw": 5,
+      "draw": 6,
       "lost": 6,
-      "gf": 18,
-      "ga": 17,
+      "gf": 19,
+      "ga": 18,
       "gd": 1,
-      "pts": 23
+      "pts": 24
     },
     {
       "pos": 12,
@@ -226,6 +226,18 @@
     },
     {
       "pos": 13,
+      "team": "Everton",
+      "played": 18,
+      "won": 4,
+      "draw": 7,
+      "lost": 7,
+      "gf": 18,
+      "ga": 25,
+      "gd": -7,
+      "pts": 19
+    },
+    {
+      "pos": 14,
       "team": "Nott'm Forest",
       "played": 17,
       "won": 4,
@@ -234,18 +246,6 @@
       "gf": 17,
       "ga": 23,
       "gd": -6,
-      "pts": 18
-    },
-    {
-      "pos": 14,
-      "team": "Everton",
-      "played": 17,
-      "won": 4,
-      "draw": 6,
-      "lost": 7,
-      "gf": 18,
-      "ga": 25,
-      "gd": -7,
       "pts": 18
     },
     {
@@ -329,7 +329,7 @@
     },
     {
       "type": "TRANSFER",
-      "player": "Man Utd",
+      "player": "Vinicius Jr",
       "status": "Reported target"
     }
   ]
