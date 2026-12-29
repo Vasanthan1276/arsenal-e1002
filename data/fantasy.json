@@ -1,5 +1,5 @@
 {
-  "updated": "28 DEC, 14:54 SGT",
+  "updated": "29 DEC, 11:03 SGT",
   "gameweek": 17,
   "main": {
     "key": "main",
@@ -11,7 +11,7 @@
     "gameweek": 17,
     "gameweekPoints": 74,
     "totalPoints": 1138,
-    "overallRank": 40187,
+    "overallRank": 41099,
     "bank": 1.4,
     "value": 103.7,
     "activeChip": null,
@@ -250,8 +250,8 @@
       "gameweek": 17,
       "entryName": "Golden Eagles D1",
       "gameweekPoints": 39,
-      "totalPoints": 705,
-      "leaguePoints": 30,
+      "totalPoints": 744,
+      "leaguePoints": 33,
       "leagueRank": 2,
       "players": [
         {
@@ -424,49 +424,49 @@
         {
           "rank": 1,
           "name": "FC Rote Funken 01",
-          "points": 672,
-          "leaguePoints": 31
+          "points": 713,
+          "leaguePoints": 34
         },
         {
           "rank": 2,
           "name": "Golden Eagles D1",
-          "points": 705,
-          "leaguePoints": 30
+          "points": 744,
+          "leaguePoints": 33
         },
         {
           "rank": 3,
           "name": "Coldah fc",
-          "points": 659,
-          "leaguePoints": 25
+          "points": 695,
+          "leaguePoints": 28
         },
         {
           "rank": 4,
           "name": "A-ROLE",
-          "points": 650,
+          "points": 686,
           "leaguePoints": 25
         },
         {
           "rank": 5,
           "name": "Selborne FC",
-          "points": 566,
+          "points": 592,
           "leaguePoints": 22
         },
         {
           "rank": 6,
-          "name": "Danny",
-          "points": 569,
+          "name": "XabiXI",
+          "points": 592,
           "leaguePoints": 21
         },
         {
-          "rank": 7,
-          "name": "XabiXI",
-          "points": 555,
-          "leaguePoints": 18
+          "rank": 6,
+          "name": "Danny",
+          "points": 592,
+          "leaguePoints": 21
         },
         {
           "rank": 8,
           "name": "Mr Vệ",
-          "points": 423,
+          "points": 446,
           "leaguePoints": 18
         }
       ]
@@ -663,32 +663,32 @@
         {
           "rank": 2,
           "name": "Dont stop Baleba-ing",
-          "points": 759,
-          "leaguePoints": 759
+          "points": 760,
+          "leaguePoints": 760
         },
         {
           "rank": 3,
           "name": "1MDD",
-          "points": 697,
-          "leaguePoints": 697
+          "points": 702,
+          "leaguePoints": 702
         },
         {
           "rank": 4,
           "name": "Dinezine Dizane",
-          "points": 574,
-          "leaguePoints": 574
+          "points": 584,
+          "leaguePoints": 584
         },
         {
           "rank": 5,
           "name": "Kubsi FC",
-          "points": 526,
-          "leaguePoints": 526
+          "points": 540,
+          "leaguePoints": 540
         },
         {
           "rank": 6,
           "name": "y0y0y",
-          "points": 524,
-          "leaguePoints": 524
+          "points": 532,
+          "leaguePoints": 532
         },
         {
           "rank": 7,
@@ -699,8 +699,8 @@
         {
           "rank": 8,
           "name": "DontBottleIt",
-          "points": 494,
-          "leaguePoints": 494
+          "points": 497,
+          "leaguePoints": 497
         }
       ]
     }
