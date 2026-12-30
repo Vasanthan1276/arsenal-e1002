@@ -1,13 +1,6 @@
 {
-  "updated": "30 DEC 20:15 SGT",
+  "updated": "31 DEC 03:42 SGT",
   "fixtures": [
-    {
-      "date": "31 DEC",
-      "home": "FULHAM",
-      "away": "ARSENAL",
-      "time": "03:30 SGT",
-      "utcDate": "2026-12-30T19:30:00Z"
-    },
     {
       "date": "02 JAN",
       "home": "ARSENAL",
@@ -28,6 +21,13 @@
       "away": "ARSENAL",
       "time": "23:00 SGT",
       "utcDate": "2027-01-16T15:00:00Z"
+    },
+    {
+      "date": "24 JAN",
+      "home": "ARSENAL",
+      "away": "NEWCASTLE",
+      "time": "01:30 SGT",
+      "utcDate": "2027-01-23T17:30:00Z"
     }
   ],
   "results": [
@@ -83,14 +83,14 @@
     {
       "pos": 1,
       "team": "Arsenal",
-      "played": 17,
+      "played": 18,
       "won": 11,
-      "draw": 5,
+      "draw": 6,
       "lost": 1,
       "gf": 29,
       "ga": 15,
       "gd": 14,
-      "pts": 38
+      "pts": 39
     },
     {
       "pos": 2,
@@ -142,6 +142,18 @@
     },
     {
       "pos": 6,
+      "team": "Brentford",
+      "played": 18,
+      "won": 7,
+      "draw": 8,
+      "lost": 3,
+      "gf": 30,
+      "ga": 17,
+      "gd": 13,
+      "pts": 29
+    },
+    {
+      "pos": 7,
       "team": "Aston Villa",
       "played": 17,
       "won": 7,
@@ -151,18 +163,6 @@
       "ga": 23,
       "gd": 8,
       "pts": 28
-    },
-    {
-      "pos": 7,
-      "team": "Brentford",
-      "played": 17,
-      "won": 6,
-      "draw": 8,
-      "lost": 3,
-      "gf": 29,
-      "ga": 17,
-      "gd": 12,
-      "pts": 26
     },
     {
       "pos": 8,
@@ -179,14 +179,14 @@
     {
       "pos": 9,
       "team": "Newcastle",
-      "played": 17,
+      "played": 18,
       "won": 7,
-      "draw": 4,
+      "draw": 5,
       "lost": 6,
       "gf": 26,
       "ga": 23,
       "gd": 3,
-      "pts": 25
+      "pts": 26
     },
     {
       "pos": 10,
@@ -215,17 +215,29 @@
     {
       "pos": 12,
       "team": "Bournemouth",
-      "played": 17,
+      "played": 18,
       "won": 6,
-      "draw": 5,
+      "draw": 6,
       "lost": 6,
       "gf": 22,
       "ga": 23,
       "gd": -1,
-      "pts": 23
+      "pts": 24
     },
     {
       "pos": 13,
+      "team": "Nott'm Forest",
+      "played": 18,
+      "won": 4,
+      "draw": 7,
+      "lost": 7,
+      "gf": 17,
+      "ga": 23,
+      "gd": -6,
+      "pts": 19
+    },
+    {
+      "pos": 14,
       "team": "Everton",
       "played": 18,
       "won": 4,
@@ -237,76 +249,64 @@
       "pts": 19
     },
     {
-      "pos": 14,
-      "team": "Nott'm Forest",
-      "played": 17,
-      "won": 4,
-      "draw": 6,
-      "lost": 7,
-      "gf": 17,
-      "ga": 23,
-      "gd": -6,
-      "pts": 18
-    },
-    {
       "pos": 15,
       "team": "Sunderland",
-      "played": 17,
+      "played": 18,
       "won": 4,
       "draw": 5,
-      "lost": 8,
+      "lost": 9,
       "gf": 16,
-      "ga": 25,
-      "gd": -9,
+      "ga": 26,
+      "gd": -10,
       "pts": 17
     },
     {
       "pos": 16,
-      "team": "Coventry",
-      "played": 17,
-      "won": 5,
-      "draw": 1,
-      "lost": 11,
-      "gf": 18,
-      "ga": 37,
-      "gd": -19,
-      "pts": 16
+      "team": "Man United",
+      "played": 18,
+      "won": 4,
+      "draw": 5,
+      "lost": 9,
+      "gf": 24,
+      "ga": 35,
+      "gd": -11,
+      "pts": 17
     },
     {
       "pos": 17,
-      "team": "Man United",
-      "played": 17,
-      "won": 3,
-      "draw": 5,
-      "lost": 9,
-      "gf": 23,
-      "ga": 35,
-      "gd": -12,
-      "pts": 14
+      "team": "Coventry",
+      "played": 18,
+      "won": 5,
+      "draw": 1,
+      "lost": 12,
+      "gf": 18,
+      "ga": 38,
+      "gd": -20,
+      "pts": 16
     },
     {
       "pos": 18,
       "team": "Fulham",
-      "played": 17,
+      "played": 18,
       "won": 2,
-      "draw": 7,
+      "draw": 8,
       "lost": 8,
       "gf": 15,
       "ga": 27,
       "gd": -12,
-      "pts": 13
+      "pts": 14
     },
     {
       "pos": 19,
       "team": "Crystal Palace",
-      "played": 17,
+      "played": 18,
       "won": 3,
-      "draw": 4,
+      "draw": 5,
       "lost": 10,
       "gf": 23,
       "ga": 39,
       "gd": -16,
-      "pts": 13
+      "pts": 14
     },
     {
       "pos": 20,
@@ -329,7 +329,7 @@
     },
     {
       "type": "TRANSFER",
-      "player": "Man Utd",
+      "player": "Antonio Nusa",
       "status": "Reported target"
     }
   ]
