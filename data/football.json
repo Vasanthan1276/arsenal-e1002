@@ -1,5 +1,5 @@
 {
-  "updated": "30 DEC 05:18 SGT",
+  "updated": "30 DEC 10:46 SGT",
   "fixtures": [
     {
       "date": "31 DEC",
@@ -123,9 +123,9 @@
       "won": 8,
       "draw": 6,
       "lost": 4,
-      "gf": 25,
+      "gf": 27,
       "ga": 14,
-      "gd": 11,
+      "gd": 13,
       "pts": 30
     },
     {
@@ -196,8 +196,8 @@
       "draw": 7,
       "lost": 5,
       "gf": 23,
-      "ga": 20,
-      "gd": 3,
+      "ga": 22,
+      "gd": 1,
       "pts": 25
     },
     {
@@ -329,7 +329,7 @@
     },
     {
       "type": "TRANSFER",
-      "player": "Vinicius Jr",
+      "player": "Aston Villa",
       "status": "Reported target"
     }
   ]

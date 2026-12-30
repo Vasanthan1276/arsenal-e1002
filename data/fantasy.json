@@ -1,5 +1,5 @@
 {
-  "updated": "30 DEC, 05:18 SGT",
+  "updated": "30 DEC, 10:46 SGT",
   "gameweek": 18,
   "main": {
     "key": "main",
@@ -9,9 +9,9 @@
     "status": "Live FPL API",
     "entryId": 6522273,
     "gameweek": 18,
-    "gameweekPoints": 0,
+    "gameweekPoints": 36,
     "totalPoints": 1174,
-    "overallRank": 14389,
+    "overallRank": 16115,
     "bank": 0,
     "value": 103.6,
     "activeChip": "wildcard",
@@ -35,9 +35,9 @@
         "name": "Elvedi",
         "position": "DEF",
         "club": "LEE",
-        "totalPoints": 76,
-        "gwPoints": 15,
-        "contribution": 15,
+        "totalPoints": 75,
+        "gwPoints": 14,
+        "contribution": 14,
         "starter": true,
         "benchOrder": null,
         "captain": false,
@@ -63,9 +63,9 @@
         "name": "Justin",
         "position": "DEF",
         "club": "LEE",
-        "totalPoints": 88,
-        "gwPoints": 13,
-        "contribution": 13,
+        "totalPoints": 87,
+        "gwPoints": 12,
+        "contribution": 12,
         "starter": true,
         "benchOrder": null,
         "captain": false,
@@ -161,9 +161,9 @@
         "name": "Haaland",
         "position": "FWD",
         "club": "MCI",
-        "totalPoints": 127,
-        "gwPoints": 1,
-        "contribution": 2,
+        "totalPoints": 128,
+        "gwPoints": 2,
+        "contribution": 4,
         "starter": true,
         "benchOrder": null,
         "captain": true,
@@ -249,7 +249,7 @@
       "entryId": 351274,
       "gameweek": 18,
       "entryName": "Golden Eagles D1",
-      "gameweekPoints": 24,
+      "gameweekPoints": 33,
       "totalPoints": 744,
       "leaguePoints": 33,
       "leagueRank": 2,
@@ -303,9 +303,9 @@
           "name": "Guéhi",
           "position": "DEF",
           "club": "MCI",
-          "totalPoints": 59,
-          "gwPoints": 2,
-          "contribution": 2,
+          "totalPoints": 67,
+          "gwPoints": 10,
+          "contribution": 10,
           "starter": true,
           "benchOrder": null
         },
@@ -369,9 +369,9 @@
           "name": "Barry",
           "position": "FWD",
           "club": "EVE",
-          "totalPoints": 78,
-          "gwPoints": 0,
-          "contribution": 0,
+          "totalPoints": 79,
+          "gwPoints": 1,
+          "contribution": 1,
           "starter": true,
           "benchOrder": null
         },
@@ -482,8 +482,8 @@
       "entryId": 351935,
       "gameweek": 18,
       "entryName": "Golden Eagles D2",
-      "gameweekPoints": 27,
-      "totalPoints": 837,
+      "gameweekPoints": 26,
+      "totalPoints": 863,
       "leaguePoints": null,
       "leagueRank": 1,
       "players": [
@@ -536,9 +536,9 @@
           "name": "Elvedi",
           "position": "DEF",
           "club": "LEE",
-          "totalPoints": 76,
-          "gwPoints": 15,
-          "contribution": 15,
+          "totalPoints": 75,
+          "gwPoints": 14,
+          "contribution": 14,
           "starter": true,
           "benchOrder": null
         },
@@ -657,50 +657,50 @@
         {
           "rank": 1,
           "name": "Golden Eagles D2",
-          "points": 837,
-          "leaguePoints": 837
+          "points": 863,
+          "leaguePoints": 863
         },
         {
           "rank": 2,
           "name": "Dont stop Baleba-ing",
-          "points": 760,
-          "leaguePoints": 760
+          "points": 775,
+          "leaguePoints": 775
         },
         {
           "rank": 3,
           "name": "1MDD",
-          "points": 702,
-          "leaguePoints": 702
+          "points": 717,
+          "leaguePoints": 717
         },
         {
           "rank": 4,
           "name": "Dinezine Dizane",
-          "points": 584,
-          "leaguePoints": 584
+          "points": 591,
+          "leaguePoints": 591
         },
         {
           "rank": 5,
           "name": "Kubsi FC",
-          "points": 540,
-          "leaguePoints": 540
+          "points": 547,
+          "leaguePoints": 547
         },
         {
           "rank": 6,
           "name": "y0y0y",
-          "points": 532,
-          "leaguePoints": 532
+          "points": 544,
+          "leaguePoints": 544
         },
         {
           "rank": 7,
           "name": "Mighty",
-          "points": 516,
-          "leaguePoints": 516
+          "points": 529,
+          "leaguePoints": 529
         },
         {
           "rank": 8,
           "name": "DontBottleIt",
-          "points": 497,
-          "leaguePoints": 497
+          "points": 508,
+          "leaguePoints": 508
         }
       ]
     }
