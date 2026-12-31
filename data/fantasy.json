@@ -1,5 +1,5 @@
 {
-  "updated": "31 DEC, 09:07 SGT",
+  "updated": "31 DEC, 17:34 SGT",
   "gameweek": 18,
   "main": {
     "key": "main",
@@ -11,7 +11,7 @@
     "gameweek": 18,
     "gameweekPoints": 87,
     "totalPoints": 1225,
-    "overallRank": 24491,
+    "overallRank": 22590,
     "bank": 0,
     "value": 103.6,
     "activeChip": "wildcard",
@@ -250,8 +250,8 @@
       "gameweek": 18,
       "entryName": "Golden Eagles D1",
       "gameweekPoints": 65,
-      "totalPoints": 744,
-      "leaguePoints": 33,
+      "totalPoints": 809,
+      "leaguePoints": 36,
       "leagueRank": 2,
       "players": [
         {
@@ -424,49 +424,49 @@
         {
           "rank": 1,
           "name": "FC Rote Funken 01",
-          "points": 713,
-          "leaguePoints": 34
+          "points": 765,
+          "leaguePoints": 37
         },
         {
           "rank": 2,
           "name": "Golden Eagles D1",
-          "points": 744,
-          "leaguePoints": 33
+          "points": 809,
+          "leaguePoints": 36
         },
         {
           "rank": 3,
           "name": "Coldah fc",
-          "points": 695,
+          "points": 744,
           "leaguePoints": 28
         },
         {
           "rank": 4,
           "name": "A-ROLE",
-          "points": 686,
+          "points": 730,
           "leaguePoints": 25
         },
         {
           "rank": 5,
-          "name": "Selborne FC",
-          "points": 592,
-          "leaguePoints": 22
+          "name": "Danny",
+          "points": 643,
+          "leaguePoints": 24
         },
         {
           "rank": 6,
           "name": "XabiXI",
-          "points": 592,
-          "leaguePoints": 21
+          "points": 630,
+          "leaguePoints": 24
         },
         {
-          "rank": 6,
-          "name": "Danny",
-          "points": 592,
-          "leaguePoints": 21
+          "rank": 7,
+          "name": "Selborne FC",
+          "points": 617,
+          "leaguePoints": 22
         },
         {
           "rank": 8,
           "name": "Mr Vệ",
-          "points": 446,
+          "points": 455,
           "leaguePoints": 18
         }
       ]
@@ -482,8 +482,8 @@
       "entryId": 351935,
       "gameweek": 18,
       "entryName": "Golden Eagles D2",
-      "gameweekPoints": 90,
-      "totalPoints": 927,
+      "gameweekPoints": 88,
+      "totalPoints": 925,
       "leaguePoints": null,
       "leagueRank": 1,
       "players": [
@@ -558,9 +558,9 @@
           "name": "B.Fernandes",
           "position": "MID",
           "club": "MUN",
-          "totalPoints": 102,
-          "gwPoints": 10,
-          "contribution": 10,
+          "totalPoints": 100,
+          "gwPoints": 8,
+          "contribution": 8,
           "starter": true,
           "benchOrder": null
         },
@@ -657,50 +657,50 @@
         {
           "rank": 1,
           "name": "Golden Eagles D2",
-          "points": 927,
-          "leaguePoints": 927
+          "points": 925,
+          "leaguePoints": 925
         },
         {
           "rank": 2,
           "name": "Dont stop Baleba-ing",
-          "points": 799,
-          "leaguePoints": 799
+          "points": 804,
+          "leaguePoints": 804
         },
         {
           "rank": 3,
           "name": "1MDD",
-          "points": 743,
-          "leaguePoints": 743
+          "points": 754,
+          "leaguePoints": 754
         },
         {
           "rank": 4,
           "name": "Dinezine Dizane",
-          "points": 616,
-          "leaguePoints": 616
+          "points": 624,
+          "leaguePoints": 624
         },
         {
           "rank": 5,
           "name": "y0y0y",
+          "points": 570,
+          "leaguePoints": 570
+        },
+        {
+          "rank": 6,
+          "name": "Kubsi FC",
           "points": 569,
           "leaguePoints": 569
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Mighty",
           "points": 568,
           "leaguePoints": 568
         },
         {
-          "rank": 7,
-          "name": "Kubsi FC",
-          "points": 555,
-          "leaguePoints": 555
-        },
-        {
           "rank": 8,
           "name": "DontBottleIt",
-          "points": 514,
-          "leaguePoints": 514
+          "points": 515,
+          "leaguePoints": 515
         }
       ]
     }
