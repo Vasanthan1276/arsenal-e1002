@@ -1,5 +1,5 @@
 {
-  "updated": "02 JAN 00:47 SGT",
+  "updated": "02 JAN 07:50 SGT",
   "fixtures": [
     {
       "date": "02 JAN",
@@ -118,6 +118,18 @@
     },
     {
       "pos": 4,
+      "team": "Leeds",
+      "played": 19,
+      "won": 9,
+      "draw": 6,
+      "lost": 4,
+      "gf": 30,
+      "ga": 15,
+      "gd": 15,
+      "pts": 33
+    },
+    {
+      "pos": 5,
       "team": "Liverpool",
       "played": 18,
       "won": 9,
@@ -127,18 +139,6 @@
       "ga": 19,
       "gd": 10,
       "pts": 33
-    },
-    {
-      "pos": 5,
-      "team": "Leeds",
-      "played": 18,
-      "won": 8,
-      "draw": 6,
-      "lost": 4,
-      "gf": 27,
-      "ga": 14,
-      "gd": 13,
-      "pts": 30
     },
     {
       "pos": 6,
@@ -239,13 +239,13 @@
     {
       "pos": 14,
       "team": "Everton",
-      "played": 18,
+      "played": 19,
       "won": 4,
       "draw": 7,
-      "lost": 7,
-      "gf": 18,
-      "ga": 25,
-      "gd": -7,
+      "lost": 8,
+      "gf": 19,
+      "ga": 28,
+      "gd": -9,
       "pts": 19
     },
     {
