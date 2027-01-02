@@ -1,5 +1,5 @@
 {
-  "updated": "02 JAN 07:50 SGT",
+  "updated": "02 JAN 14:43 SGT",
   "fixtures": [
     {
       "date": "02 JAN",
@@ -326,11 +326,6 @@
       "type": "INJURY",
       "player": "Bukayo Saka",
       "status": "Thigh injury"
-    },
-    {
-      "type": "TRANSFER",
-      "player": "Antonio Nusa",
-      "status": "Reported target"
     }
   ]
 }
