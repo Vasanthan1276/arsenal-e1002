@@ -1,5 +1,5 @@
 {
-  "updated": "02 JAN 23:28 SGT",
+  "updated": "03 JAN 04:51 SGT",
   "fixtures": [
     {
       "date": "06 JAN",
@@ -32,6 +32,14 @@
   ],
   "results": [
     {
+      "date": "02 JAN",
+      "home": "ARSENAL",
+      "away": "IPSWICH",
+      "homeScore": 2,
+      "awayScore": 0,
+      "outcome": "W"
+    },
+    {
       "date": "31 DEC",
       "home": "FULHAM",
       "away": "ARSENAL",
@@ -62,21 +70,13 @@
       "homeScore": 4,
       "awayScore": 1,
       "outcome": "W"
-    },
-    {
-      "date": "07 DEC",
-      "home": "TOTTENHAM",
-      "away": "ARSENAL",
-      "homeScore": 1,
-      "awayScore": 1,
-      "outcome": "D"
     }
   ],
   "form": [
-    "D",
     "W",
     "W",
     "D",
+    "W",
     "W"
   ],
   "standings": [
@@ -84,13 +84,13 @@
       "pos": 1,
       "team": "Arsenal",
       "played": 19,
-      "won": 12,
-      "draw": 6,
+      "won": 13,
+      "draw": 5,
       "lost": 1,
-      "gf": 31,
+      "gf": 33,
       "ga": 16,
-      "gd": 15,
-      "pts": 42
+      "gd": 17,
+      "pts": 44
     },
     {
       "pos": 2,
@@ -106,6 +106,18 @@
     },
     {
       "pos": 3,
+      "team": "Liverpool",
+      "played": 19,
+      "won": 10,
+      "draw": 6,
+      "lost": 3,
+      "gf": 31,
+      "ga": 20,
+      "gd": 11,
+      "pts": 36
+    },
+    {
+      "pos": 4,
       "team": "Man City",
       "played": 18,
       "won": 10,
@@ -115,18 +127,6 @@
       "ga": 22,
       "gd": 12,
       "pts": 35
-    },
-    {
-      "pos": 4,
-      "team": "Liverpool",
-      "played": 19,
-      "won": 9,
-      "draw": 7,
-      "lost": 3,
-      "gf": 29,
-      "ga": 19,
-      "gd": 10,
-      "pts": 34
     },
     {
       "pos": 5,
@@ -145,12 +145,12 @@
       "team": "Brentford",
       "played": 19,
       "won": 7,
-      "draw": 8,
-      "lost": 4,
-      "gf": 32,
-      "ga": 19,
-      "gd": 13,
-      "pts": 29
+      "draw": 9,
+      "lost": 3,
+      "gf": 36,
+      "ga": 22,
+      "gd": 14,
+      "pts": 30
     },
     {
       "pos": 7,
@@ -167,17 +167,41 @@
     {
       "pos": 8,
       "team": "Aston Villa",
-      "played": 18,
+      "played": 19,
       "won": 7,
-      "draw": 7,
+      "draw": 8,
       "lost": 4,
-      "gf": 33,
-      "ga": 28,
+      "gf": 34,
+      "ga": 29,
       "gd": 5,
-      "pts": 28
+      "pts": 29
     },
     {
       "pos": 9,
+      "team": "Hull City",
+      "played": 19,
+      "won": 7,
+      "draw": 7,
+      "lost": 5,
+      "gf": 24,
+      "ga": 22,
+      "gd": 2,
+      "pts": 28
+    },
+    {
+      "pos": 10,
+      "team": "Bournemouth",
+      "played": 19,
+      "won": 7,
+      "draw": 6,
+      "lost": 6,
+      "gf": 25,
+      "ga": 24,
+      "gd": 1,
+      "pts": 27
+    },
+    {
+      "pos": 11,
       "team": "Newcastle",
       "played": 18,
       "won": 7,
@@ -186,30 +210,6 @@
       "gf": 28,
       "ga": 25,
       "gd": 3,
-      "pts": 26
-    },
-    {
-      "pos": 10,
-      "team": "Bournemouth",
-      "played": 18,
-      "won": 7,
-      "draw": 5,
-      "lost": 6,
-      "gf": 24,
-      "ga": 23,
-      "gd": 1,
-      "pts": 26
-    },
-    {
-      "pos": 11,
-      "team": "Hull City",
-      "played": 19,
-      "won": 6,
-      "draw": 8,
-      "lost": 5,
-      "gf": 23,
-      "ga": 22,
-      "gd": 1,
       "pts": 26
     },
     {
@@ -228,13 +228,13 @@
       "pos": 13,
       "team": "Nott'm Forest",
       "played": 19,
-      "won": 4,
-      "draw": 8,
+      "won": 5,
+      "draw": 7,
       "lost": 7,
-      "gf": 19,
+      "gf": 20,
       "ga": 25,
-      "gd": -6,
-      "pts": 20
+      "gd": -5,
+      "pts": 22
     },
     {
       "pos": 14,
@@ -250,18 +250,6 @@
     },
     {
       "pos": 15,
-      "team": "Sunderland",
-      "played": 19,
-      "won": 4,
-      "draw": 6,
-      "lost": 9,
-      "gf": 16,
-      "ga": 27,
-      "gd": -11,
-      "pts": 18
-    },
-    {
-      "pos": 16,
       "team": "Man United",
       "played": 19,
       "won": 4,
@@ -273,52 +261,64 @@
       "pts": 17
     },
     {
+      "pos": 16,
+      "team": "Sunderland",
+      "played": 19,
+      "won": 4,
+      "draw": 5,
+      "lost": 10,
+      "gf": 16,
+      "ga": 28,
+      "gd": -12,
+      "pts": 17
+    },
+    {
       "pos": 17,
       "team": "Coventry",
       "played": 19,
       "won": 5,
-      "draw": 2,
-      "lost": 12,
-      "gf": 19,
-      "ga": 40,
-      "gd": -21,
-      "pts": 17
+      "draw": 1,
+      "lost": 13,
+      "gf": 20,
+      "ga": 42,
+      "gd": -22,
+      "pts": 16
     },
     {
       "pos": 18,
       "team": "Crystal Palace",
       "played": 19,
-      "won": 4,
-      "draw": 4,
+      "won": 3,
+      "draw": 5,
       "lost": 11,
-      "gf": 24,
-      "ga": 41,
-      "gd": -17,
-      "pts": 16
+      "gf": 27,
+      "ga": 45,
+      "gd": -18,
+      "pts": 14
     },
     {
       "pos": 19,
       "team": "Fulham",
       "played": 19,
       "won": 2,
-      "draw": 8,
-      "lost": 9,
+      "draw": 7,
+      "lost": 10,
       "gf": 16,
-      "ga": 29,
-      "gd": -13,
-      "pts": 14
+      "ga": 30,
+      "gd": -14,
+      "pts": 13
     },
     {
       "pos": 20,
       "team": "Ipswich",
       "played": 19,
       "won": 3,
-      "draw": 5,
-      "lost": 11,
+      "draw": 4,
+      "lost": 12,
       "gf": 18,
-      "ga": 39,
-      "gd": -21,
-      "pts": 14
+      "ga": 41,
+      "gd": -23,
+      "pts": 13
     }
   ],
   "squadWatch": [
@@ -334,7 +334,7 @@
     },
     {
       "type": "TRANSFER",
-      "player": "Antonio Nusa",
+      "player": "Man Utd",
       "status": "Reported target"
     }
   ]
